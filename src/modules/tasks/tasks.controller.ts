@@ -1,18 +1,20 @@
-import { Body, Controller, Get, Param, Patch, Query } from '@nestjs/common';
-import { ApiOperation, ApiQuery, ApiTags } from '@nestjs/swagger';
+import { Body, Controller, Get, Headers, Param, Patch, Query } from '@nestjs/common';
+import { ApiBearerAuth, ApiOperation, ApiQuery, ApiTags } from '@nestjs/swagger';
 import { LAND_UNITS, LandUnitKey } from '../../common/provenance';
+import { verifyOptionalBearer } from '../../common/security.utils';
 import { TasksService } from './tasks.service';
 
 @ApiTags('Farming Tasks & Timeline')
+@ApiBearerAuth()
 @Controller('tasks')
 export class TasksController {
   constructor(private readonly tasksService: TasksService) {}
 
   @Get()
-  @ApiOperation({ summary: 'List saved farming tasks from MongoDB' })
+  @ApiOperation({ summary: 'List saved farming tasks scoped to current user (or public demo farms)' })
   @ApiQuery({ name: 'farmId', required: false })
-  listSaved(@Query('farmId') farmId?: string) {
-    return this.tasksService.listSavedTasks(farmId);
+  listSaved(@Query('farmId') farmId?: string, @Headers('authorization') auth?: string) {
+    return this.tasksService.listSavedTasks(farmId, verifyOptionalBearer(auth));
   }
 
   @Patch(':id/status')
@@ -20,8 +22,9 @@ export class TasksController {
   updateStatus(
     @Param('id') id: string,
     @Body() body: { status: string; scheduledDate?: string },
+    @Headers('authorization') auth?: string,
   ) {
-    return this.tasksService.updateTaskStatus(id, body.status, body.scheduledDate);
+    return this.tasksService.updateTaskStatus(id, body.status, body.scheduledDate, verifyOptionalBearer(auth));
   }
 
   @Get('generate')

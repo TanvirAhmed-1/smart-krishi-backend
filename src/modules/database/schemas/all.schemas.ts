@@ -243,6 +243,7 @@ export const FarmExpenseSchema = new Schema(
 
 export const FarmTaskSchema = new Schema(
   {
+    userId: { type: String, index: true },
     farmId: { type: String, required: true, index: true },
     cropSlug: { type: String, required: true },
     cropNameBn: { type: String },
@@ -305,6 +306,7 @@ export const FarmHarvestSchema = new Schema(
 
 export const NotificationSchema = new Schema(
   {
+    userId: { type: String, index: true },
     upazilaId: { type: String, index: true },
     category: {
       type: String,

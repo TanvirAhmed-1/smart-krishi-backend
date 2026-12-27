@@ -201,11 +201,18 @@ export class FarmsService {
       unit,
     });
 
+    let ownerUserId: string | undefined = actor?.sub;
+    if (!ownerUserId && this.db.isConnected() && this.db.FarmModel) {
+      const parentFarm: any = await this.db.FarmModel.findById(farmId).lean();
+      if (parentFarm?.userId) ownerUserId = String(parentFarm.userId);
+    }
+
     if (this.db.isConnected() && this.db.FarmCropModel) {
       const saved = await this.db.FarmCropModel.create(doc);
       if (this.db.FarmTaskModel && generated.data.tasks.length) {
         await this.db.FarmTaskModel.insertMany(
           generated.data.tasks.map((t: any) => ({
+            ...(ownerUserId ? { userId: ownerUserId } : {}),
             farmId,
             cropSlug: crop.slug,
             cropNameBn: crop.nameBn,
@@ -421,15 +428,21 @@ export class FarmsService {
       );
       farmRecord = createdFarm.data;
       targetFarmId = String(farmRecord._id);
+    } else {
+      await this.assertFarmIdAccess(targetFarmId, actor);
     }
 
-    const addedCrop = await this.addCropToFarm(targetFarmId, {
-      cropSlug: crop.slug,
-      varietyName: dto.varietyName,
-      plantingDate: dto.plantingDate || new Date().toISOString().slice(0, 10),
-      area: Number(dto.area) || 1,
-      unit: dto.unit || 'bigha',
-    });
+    const addedCrop = await this.addCropToFarm(
+      targetFarmId,
+      {
+        cropSlug: crop.slug,
+        varietyName: dto.varietyName,
+        plantingDate: dto.plantingDate || new Date().toISOString().slice(0, 10),
+        area: Number(dto.area) || 1,
+        unit: dto.unit || 'bigha',
+      },
+      actor,
+    );
 
     const schedule = this.tasksService.generateSchedule({
       cropSlug: crop.slug,
@@ -445,6 +458,7 @@ export class FarmsService {
       );
       await this.db.NotificationModel.insertMany(
         keyMilestones.map((m: any) => ({
+          ...(actor?.sub ? { userId: actor.sub } : {}),
           upazilaId: dto.upazilaId || '1',
           category: m.taskType === 'HARVEST' ? 'harvest' : 'task',
           severity: m.taskType.startsWith('IPM') ? 'warning' : 'info',

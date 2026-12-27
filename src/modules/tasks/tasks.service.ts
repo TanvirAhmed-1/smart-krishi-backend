@@ -1,25 +1,72 @@
-import { Injectable, NotFoundException } from '@nestjs/common';
+import { ForbiddenException, Injectable, NotFoundException } from '@nestjs/common';
 import cropsCatalog from '../../data/crops-catalog.json';
 import { LAND_UNITS, LandUnitKey, toHectares } from '../../common/provenance';
+import { JwtActor } from '../../common/security.utils';
 import { DatabaseService } from '../database/database.service';
 
 @Injectable()
 export class TasksService {
   constructor(private readonly db: DatabaseService) {}
 
-  async listSavedTasks(farmId?: string) {
+  private async getAccessibleFarmIds(actor?: JwtActor | null): Promise<Set<string> | null> {
+    if (actor && ['Admin', 'Super Admin'].includes(actor.role)) return null;
+    if (!this.db.isConnected() || !this.db.FarmModel) return new Set();
+    const farmFilter = actor?.sub
+      ? { $or: [{ userId: actor.sub }, { userId: { $exists: false } }, { userId: null }] }
+      : { $or: [{ userId: { $exists: false } }, { userId: null }] };
+    const farms = await this.db.FarmModel.find(farmFilter, { _id: 1 }).lean();
+    return new Set(farms.map((f: any) => String(f._id)));
+  }
+
+  async listSavedTasks(farmId?: string, actor?: JwtActor | null) {
     if (this.db.isConnected() && this.db.FarmTaskModel) {
-      const filter = farmId ? { farmId } : {};
+      const allowedFarmIds = await this.getAccessibleFarmIds(actor);
+      if (farmId && allowedFarmIds && !allowedFarmIds.has(String(farmId))) {
+        throw new ForbiddenException('এই খামারের কাজগুলো দেখার অনুমতি নেই।');
+      }
+
+      const isAdmin = Boolean(actor && ['Admin', 'Super Admin'].includes(actor.role));
+      let filter: Record<string, any>;
+      if (farmId) {
+        filter = { farmId };
+      } else if (isAdmin) {
+        filter = {};
+      } else if (actor?.sub) {
+        filter = {
+          $or: [
+            { userId: actor.sub },
+            ...(allowedFarmIds?.size ? [{ farmId: { $in: Array.from(allowedFarmIds) } }] : []),
+          ],
+        };
+      } else {
+        filter = allowedFarmIds?.size
+          ? { farmId: { $in: Array.from(allowedFarmIds) }, $or: [{ userId: { $exists: false } }, { userId: null }] }
+          : { userId: { $exists: false } };
+      }
+
       const tasks = await this.db.FarmTaskModel.find(filter).sort({ scheduledDate: 1 }).lean();
       return { persistence: 'MONGODB', data: tasks };
     }
     return { persistence: 'IN_MEMORY_FALLBACK', data: [] };
   }
 
-  async updateTaskStatus(id: string, status: string, scheduledDate?: string) {
+  async updateTaskStatus(id: string, status: string, scheduledDate?: string, actor?: JwtActor | null) {
     if (!this.db.isConnected() || !this.db.FarmTaskModel) {
       return { persistence: 'IN_MEMORY_FALLBACK', updated: false };
     }
+    const existing: any = await this.db.FarmTaskModel.findById(id).lean();
+    if (!existing) throw new NotFoundException(`Task ${id} not found`);
+
+    const isAdmin = Boolean(actor && ['Admin', 'Super Admin'].includes(actor.role));
+    let ownerId: string | undefined = existing.userId ? String(existing.userId) : undefined;
+    if (!ownerId && existing.farmId && this.db.FarmModel) {
+      const farm: any = await this.db.FarmModel.findById(existing.farmId).lean();
+      if (farm?.userId) ownerId = String(farm.userId);
+    }
+    if (ownerId && !isAdmin && String(actor?.sub || '') !== ownerId) {
+      throw new ForbiddenException('আপনি শুধুমাত্র নিজের খামারের কাজ পরিবর্তন করতে পারবেন।');
+    }
+
     const update: Record<string, any> = { status };
     if (scheduledDate) update.scheduledDate = scheduledDate;
     const updated = await this.db.FarmTaskModel.findByIdAndUpdate(
