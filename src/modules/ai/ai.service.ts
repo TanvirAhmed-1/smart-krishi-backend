@@ -92,7 +92,7 @@ export class AiService {
     if (apiKey && apiKey.trim().length > 10) {
       try {
         const ai = new GoogleGenAI({ apiKey });
-        const model = (process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite').trim();
+        const model = (process.env.GEMINI_MODEL || 'gemini-2.5-flash').trim();
         const systemInstruction = `তুমি Smart Krishi AI — বাংলাদেশের কৃষকদের জন্য একটি বিশ্বস্ত বাংলা কৃষি সহায়ক।
 নিয়ম:
 1. কখনোই নিজের মনগড়া সার বা কীটনাশকের মাত্রা বানাবে না; শুধু প্রদত্ত যাচাইকৃত তথ্যের ওপর ভিত্তি করে উত্তর দাও।
@@ -207,7 +207,7 @@ ${String(dto.question || '').slice(0, 1500)}
     if (apiKey && apiKey.trim().length > 10) {
       try {
         const ai = new GoogleGenAI({ apiKey });
-        const model = (process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite').trim();
+        const model = (process.env.GEMINI_MODEL || 'gemini-2.5-flash').trim();
         const base64Data = file.buffer.toString('base64');
         const systemInstruction = `তুমি Smart Krishi AI-এর বাংলা কৃষি রোগ-বালাই বিশ্লেষক।
 নিয়ম:

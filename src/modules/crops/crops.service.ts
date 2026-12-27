@@ -85,7 +85,7 @@ export class CropsService {
         measurementType: 'OFFICIAL_GUIDELINE',
         lastSyncedAt: new Date().toISOString(),
         coveragePercent: 100,
-        limitations: ['8 major agricultural crop categories covering 14 major Bangladesh crops.'],
+        limitations: [`${enriched.length} major agricultural crop categories covering ${crops.length} Bangladesh crops.`],
       },
     };
   }
@@ -153,7 +153,7 @@ export class CropsService {
         measurementType: 'OFFICIAL_GUIDELINE',
         lastSyncedAt: new Date().toISOString(),
         coveragePercent: 100,
-        limitations: ['Covers 14 major Bangladesh crops across 8 categories; additional crops added via Admin Data Import.'],
+        limitations: [`Covers ${list.length} Bangladesh crops; additional crops can be added via Admin Data Import.`],
       },
     };
   }
@@ -241,7 +241,7 @@ export class CropsService {
     const currentMonth = dhakaNow.getUTCMonth() + 1;
     const currentMonthBn = MONTH_NAMES_BN[currentMonth] || '';
     const activeSeason =
-      currentMonth >= 11 || currentMonth <= 2
+      currentMonth >= 10 || currentMonth <= 2
         ? 'Robi'
         : currentMonth >= 3 && currentMonth <= 6
           ? 'Kharif-1'

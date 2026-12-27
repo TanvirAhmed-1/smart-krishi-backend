@@ -118,7 +118,7 @@
         "nameBn": "বীজতলা ও জমি তৈরি",
         "dayStart": 1,
         "dayEnd": 35,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/stages/boro-rice-stage-1-seedbed?_a=BAMASyl40",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/stages/boro-rice-stage-1-seedbed",
         "guidanceBn": "বোরো ধান চাষের প্রথম ধাপে (1–35 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -126,7 +126,7 @@
         "nameBn": "চারা রোপণ",
         "dayStart": 36,
         "dayEnd": 45,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/stages/boro-rice-stage-2-tillering?_a=BAMASyl40",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/stages/boro-rice-stage-2-tillering",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (36–45 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -134,7 +134,7 @@
         "nameBn": "কুশি গজানো ও ইউরিয়া উপরিপ্রয়োগ",
         "dayStart": 46,
         "dayEnd": 85,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/stages/boro-rice-stage-3-harvest?_a=BAMASyl40",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/stages/boro-rice-stage-2-tillering",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (46–85 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -142,7 +142,7 @@
         "nameBn": "থোড় ও ফুল আসা",
         "dayStart": 86,
         "dayEnd": 120,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Ohio_in_the_war_-_her_statesmen%2C_her_generals%2C_and_soldiers_%281868%29_%2814778511465%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/stages/boro-rice-stage-2-tillering",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (86–120 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -150,7 +150,7 @@
         "nameBn": "দানা গঠন ও কর্তন",
         "dayStart": 121,
         "dayEnd": 155,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/boro-rice?_a=BAMASyhK0",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/stages/boro-rice-stage-3-harvest",
         "guidanceBn": "শেষ ধাপে (121–155 দিনে) বোরো ধান পরিপক্ব হলে সঠিক সময়ে সংগ্রহ করুন এবং বাজারজাত বা সংরক্ষণের জন্য পরিষ্কার রাখুন।"
       }
     ],
@@ -159,29 +159,29 @@
         "nameBn": "ব্লাস্ট রোগ (Blast)",
         "symptomsBn": "পাতায় চোখের মতো দাগ ও শীষ শুকিয়ে যাওয়া",
         "ipmBn": "সুষম সার ব্যবহার, আক্রান্ত ক্ষেতে পানি ধরে রাখা ও অনুমোদিত ছত্রাকনাশক",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/BLAST_on_Hercules_Kiruna_2005.jpeg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_rice_blast",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/8/8f/BLAST_on_Hercules_Kiruna_2005.jpeg",
-          "https://upload.wikimedia.org/wikipedia/commons/a/ab/BLAST_on_flightline_kiruna_2005.jpeg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_rice_blast",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_leaf_spot_mildew"
         ]
       },
       {
         "nameBn": "মাজরা পোকা (Stem Borer)",
         "symptomsBn": "মাঝের ডগা শুকিয়ে মরা (ডেড হার্ট) বা সাদা শীষ",
         "ipmBn": "আলোক ফাঁদ, পার্চিং ও জৈবিক দমন",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_caterpillar_borer",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_caterpillar_borer",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_brinjal_borer"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/boro-rice?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Historic_homes_and_institutions_and_genealogical_and_personal_memoirs_of_Worcester_County%2C_Massachusetts%2C_with_a_history_of_Worcester_society_of_antiquity%3B_%281907%29_%2814780793844%29.jpg",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_paddy",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/9/9f/Historic_homes_and_institutions_and_genealogical_and_personal_memoirs_of_Worcester_County%2C_Massachusetts%2C_with_a_history_of_Worcester_society_of_antiquity%3B_%281907%29_%2814780793844%29.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/2/29/Ohio_in_the_war_-_her_statesmen%2C_her_generals%2C_and_soldiers_%281868%29_%2814778511465%29.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/7/73/Java_and_her_neighbours%3B_a_traveller%27s_notes_in_Java_Celebes%2C_the_Moluccas_and_Sumatra_%281914%29_%2814577194227%29.jpg"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_paddy",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/stages/boro-rice-stage-1-seedbed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth"
     ]
   },
   {
@@ -294,7 +294,7 @@
         "nameBn": "বীজতলা",
         "dayStart": 1,
         "dayEnd": 25,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Lemont_rice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_paddy",
         "guidanceBn": "রোপা আমন ধান চাষের প্রথম ধাপে (1–25 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -302,7 +302,7 @@
         "nameBn": "রোপণ",
         "dayStart": 26,
         "dayEnd": 35,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/carrot-lp-1?_a=BAMASyl40",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/stages/boro-rice-stage-1-seedbed",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (26–35 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -310,7 +310,7 @@
         "nameBn": "কুশি ও পরিচর্যা",
         "dayStart": 36,
         "dayEnd": 70,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/carrot-lp-1?_a=BAMASyl40",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/stages/boro-rice-stage-1-seedbed",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (36–70 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -318,7 +318,7 @@
         "nameBn": "ফুল ও দানা গঠন",
         "dayStart": 71,
         "dayEnd": 100,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/carrot-lp-1?_a=BAMASyl40",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/stages/boro-rice-stage-1-seedbed",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (71–100 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -335,19 +335,19 @@
         "nameBn": "খোলপোড়া (Sheath Blight)",
         "symptomsBn": "কাণ্ডের খোলে ডিম্বাকৃতি ধূসর দাগ",
         "ipmBn": "সুষম পটাশ সার ও আগাছা পরিষ্কার রাখা",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_rice_sheath_blight",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_rice_sheath_blight",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_leaf_spot_mildew"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/aman-rice?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Lemont_rice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_paddy",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/7/7e/Lemont_rice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/carrot-lp-1?_a=BAMASyl40",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis?_a=BAMASyhK0"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_paddy",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/stages/boro-rice-stage-1-seedbed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth"
     ]
   },
   {
@@ -445,7 +445,7 @@
         "nameBn": "জমি তৈরি ও বীজ রোপণ",
         "dayStart": 1,
         "dayEnd": 10,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Potato_Flower_on_the_field.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_potato_ridges",
         "guidanceBn": "আলু চাষের প্রথম ধাপে (1–10 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -453,7 +453,7 @@
         "nameBn": "চারা গজানো ও মাটি তোলা",
         "dayStart": 11,
         "dayEnd": 35,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Solanum_tuberosum%2C_tiller%2C_Etzold_green_1.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (11–35 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -461,7 +461,7 @@
         "nameBn": "আলু গুটি বাঁধা ও সেচ",
         "dayStart": 36,
         "dayEnd": 60,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Solanum_tuberosum%2C_tiller%2C_Etzold_green_1.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (36–60 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -469,7 +469,7 @@
         "nameBn": "আলু বড় হওয়া ও হম পুলিং",
         "dayStart": 61,
         "dayEnd": 85,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Solanum_tuberosum%2C_tiller%2C_Etzold_green_1.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (61–85 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -486,19 +486,19 @@
         "nameBn": "মড়ক রোগ (Late Blight)",
         "symptomsBn": "কুয়াশা ও ঠান্ডায় পাতায় কালো পচা দাগ",
         "ipmBn": "রোগমুক্ত বীজ ও ঝুঁকিপূর্ণ আবহাওয়ায় আগাম প্রতিরোধমূলক ব্যবস্থা",
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/potato-d1-1?_a=BAMASyl40",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/potato-d1-1",
         "images": [
-          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/potato-d1-1?_a=BAMASyl40",
-          "https://upload.wikimedia.org/wikipedia/commons/7/70/Late_blight_on_potato.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/potato-d1-1",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_late_blight"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/potato?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Potato_Flower_on_the_field.jpg",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_potato_ridges",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/f/f4/Potato_Flower_on_the_field.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/d/df/Solanum_tuberosum%2C_tiller%2C_Etzold_green_1.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/5/57/Solanum_tuberosum%2C_tiller%2C_Etzold_green_3.jpg"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_potato_ridges",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/potato?_a=BAMASyhK0"
     ]
   },
   {
@@ -598,7 +598,7 @@
         "nameBn": "বীজ বপন",
         "dayStart": 1,
         "dayEnd": 7,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Mustard_field_%40santipur.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth",
         "guidanceBn": "সরিষা চাষের প্রথম ধাপে (1–7 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -606,7 +606,7 @@
         "nameBn": "পাতলাকরণ ও আগাছা দমন",
         "dayStart": 8,
         "dayEnd": 30,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Mustard_cultivation.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (8–30 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -614,7 +614,7 @@
         "nameBn": "ফুল ও হালকা সেচ",
         "dayStart": 31,
         "dayEnd": 55,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Mustard_cultivation.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (31–55 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -631,19 +631,19 @@
         "nameBn": "জাব পোকা (Aphid)",
         "symptomsBn": "ডগা ও ফুলে পোকার আক্রমণ",
         "ipmBn": "সঠিক সময়ে বপন ও আক্রান্ত ডগা অপসারণ",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Aphid_2007-1.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_aphid_whitefly",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/6/63/Aphid_2007-1.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/4/4f/Aphidoidea_fight.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_aphid_whitefly",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_mosaic_yellow_vein"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917172/smart-krishi-ai/crops/mustard?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Mustard_field_%40santipur.jpg",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/1/17/Mustard_field_%40santipur.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/4/48/Mustard_cultivation.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/1/11/Mustard_cultivation_2.jpg"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917172/smart-krishi-ai/crops/mustard?_a=BAMASyhK0"
     ]
   },
   {
@@ -745,7 +745,7 @@
         "nameBn": "বীজ বপন",
         "dayStart": 1,
         "dayEnd": 10,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Field%2C_corn%2C_Liechtenstein%2C_Mountains%2C_Alps%2C_Vaduz%2C_sky%2C_clouds%2C_landscape.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth",
         "guidanceBn": "ভুট্টা চাষের প্রথম ধাপে (1–10 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -753,7 +753,7 @@
         "nameBn": "হাঁটু সমান বৃদ্ধি ও প্রথম উপরিপ্রয়োগ",
         "dayStart": 11,
         "dayEnd": 40,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Maize_field_-_geograph.org.uk_-_476311.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (11–40 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -761,7 +761,7 @@
         "nameBn": "মোচা ও মোচার চুল আসা (গুরুত্বপূর্ণ সেচ)",
         "dayStart": 41,
         "dayEnd": 85,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Maize_field_-_geograph.org.uk_-_476311.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (41–85 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -778,19 +778,19 @@
         "nameBn": "ফল আর্মিওয়ার্ম (Fall Armyworm)",
         "symptomsBn": "ভুট্টার ডগার পাতা ছিদ্র হয়ে যাওয়া",
         "ipmBn": "ফেরোমন ফাঁদ ও প্রাকৃতিক শত্রু পোকা সংরক্ষণ",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Maize_leaf_with_damage_symptoms_caused_by_Oscinella_frit.JPG",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_caterpillar_borer",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/1/1a/Maize_leaf_with_damage_symptoms_caused_by_Oscinella_frit.JPG",
-          "https://upload.wikimedia.org/wikipedia/commons/0/00/Maize_leaf_with_damage_symptoms_caused_by_Oscinella_frit_2.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_caterpillar_borer",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_brinjal_borer"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917176/smart-krishi-ai/crops/maize?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Field%2C_corn%2C_Liechtenstein%2C_Mountains%2C_Alps%2C_Vaduz%2C_sky%2C_clouds%2C_landscape.jpg",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/c/c0/Field%2C_corn%2C_Liechtenstein%2C_Mountains%2C_Alps%2C_Vaduz%2C_sky%2C_clouds%2C_landscape.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/d/df/Maize_field_-_geograph.org.uk_-_476311.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/8/82/Maize_field_-_geograph.org.uk_-_478270.jpg"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917176/smart-krishi-ai/crops/maize?_a=BAMASyhK0"
     ]
   },
   {
@@ -878,7 +878,7 @@
         "nameBn": "বীজ বপন",
         "dayStart": 1,
         "dayEnd": 10,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/PSM_V84_D432_Rate_of_growth_of_seedlings_of_wheat.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_wheat_field",
         "guidanceBn": "গম চাষের প্রথম ধাপে (1–10 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -886,7 +886,7 @@
         "nameBn": "মুকুট শিকড় ও প্রথম সেচ (১৭-২১ দিন)",
         "dayStart": 11,
         "dayEnd": 30,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Wheat_for_Navruz.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (11–30 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -894,7 +894,7 @@
         "nameBn": "শীষ বের হওয়া ও ফুল",
         "dayStart": 31,
         "dayEnd": 70,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Wheat_for_Navruz.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (31–70 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -911,19 +911,19 @@
         "nameBn": "গম ব্লাস্ট (Wheat Blast)",
         "symptomsBn": "আংশিক বা সম্পূর্ণ সাদা শীষ",
         "ipmBn": "বারি গম-৩৩ চাষ ও সঠিক সময়ে বপন (নভেম্বর)",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/The_combine_Claas_Lexion_584_in_the_wheat_harvest.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/wheat-d1-2",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/9/9c/The_combine_Claas_Lexion_584_in_the_wheat_harvest.jpg",
-          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/wheat-d1-2?_a=BAMASyl40"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/wheat-d1-2",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_rice_blast"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/wheat?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/PSM_V84_D432_Rate_of_growth_of_seedlings_of_wheat.jpg",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_wheat_field",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/b/b6/PSM_V84_D432_Rate_of_growth_of_seedlings_of_wheat.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/4/48/Wheat_for_Navruz.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/a/a1/Wheat_buds.jpg"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_wheat_field",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/wheat?_a=BAMASyhK0"
     ]
   },
   {
@@ -1023,7 +1023,7 @@
         "nameBn": "চারা তৈরি ও রোপণ",
         "dayStart": 1,
         "dayEnd": 45,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Onion_field_at_Avenue_Farm_-_geograph.org.uk_-_208497.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_onion_field",
         "guidanceBn": "পেঁয়াজ চাষের প্রথম ধাপে (1–45 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -1031,7 +1031,7 @@
         "nameBn": "কন্দ গঠন ও পরিচর্যা",
         "dayStart": 46,
         "dayEnd": 85,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Onion_field_-_geograph.org.uk_-_374585.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (46–85 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -1048,19 +1048,19 @@
         "nameBn": "পার্পল ব্লচ (Purple Blotch)",
         "symptomsBn": "পাতায় বেগুনি দাগ ও পাতা মরে যাওয়া",
         "ipmBn": "সুষম সার ও পানি নিষ্কাশন ব্যবস্থা",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/onion-purple-blotch-v2",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/onion-purple-blotch-v2",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_onion_purple_blotch"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/onion?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Onion_field_at_Avenue_Farm_-_geograph.org.uk_-_208497.jpg",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_onion_field",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/a/a1/Onion_field_at_Avenue_Farm_-_geograph.org.uk_-_208497.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/f/f3/Onion_field_-_geograph.org.uk_-_374585.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/f/f9/Onion_field_at_Lodge_Heath_-_geograph.org.uk_-_545874.jpg"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_onion_field",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/onion?_a=BAMASyhK0"
     ]
   },
   {
@@ -1160,7 +1160,7 @@
         "nameBn": "চারা ও রোপণ",
         "dayStart": 1,
         "dayEnd": 30,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Tomato-plant.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "টমেটো চাষের প্রথম ধাপে (1–30 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -1168,7 +1168,7 @@
         "nameBn": "খুঁটি দেওয়া ও ফুল আসা",
         "dayStart": 31,
         "dayEnd": 65,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Kirschtomaten_am_Strauch_01.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_brinjal_field",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (31–65 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -1185,19 +1185,19 @@
         "nameBn": "পাতা কোঁকড়ানো ভাইরাস",
         "symptomsBn": "সাদা মাছির মাধ্যমে পাতা কুঁকড়ে যাওয়া",
         "ipmBn": "হলুদ আঠালো ফাঁদ ও রোগমুক্ত চারা",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Queensland_State_Archives_1823_Leaf_shrivelling_virus_on_tomato_crop_April_1955.png",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_tomato_leaf_curl",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/3/3c/Queensland_State_Archives_1823_Leaf_shrivelling_virus_on_tomato_crop_April_1955.png",
-          "https://upload.wikimedia.org/wikipedia/commons/7/76/Septoria_lycopersici_malagutii_leaf_spot_on_tomato_leaf.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_tomato_leaf_curl",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_mosaic_yellow_vein"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/tomato?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Tomato-plant.jpg",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/2/27/Tomato-plant.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/5/5f/Kirschtomaten_am_Strauch_01.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/5/5c/Kirschtomaten_Bl%C3%BCten_01.jpg"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_brinjal_field",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/tomato?_a=BAMASyhK0"
     ]
   },
   {
@@ -1285,7 +1285,7 @@
         "nameBn": "বপন ও বীজ শোধন",
         "dayStart": 1,
         "dayEnd": 10,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Fabaceae_%28seeds%2920100315_02.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth",
         "guidanceBn": "মসুর ডাল চাষের প্রথম ধাপে (1–10 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -1293,7 +1293,7 @@
         "nameBn": "আগাছা পরিষ্কার",
         "dayStart": 11,
         "dayEnd": 45,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Fabaceae_%28seeds%2920100315_03.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (11–45 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -1301,7 +1301,7 @@
         "nameBn": "ফুল ও শুটি",
         "dayStart": 46,
         "dayEnd": 85,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Fabaceae_%28seeds%2920100315_03.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (46–85 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -1318,19 +1318,19 @@
         "nameBn": "গোড়া পচা (Root Rot)",
         "symptomsBn": "চারা হলুদ হয়ে শুকিয়ে যাওয়া",
         "ipmBn": "বীজ শোধন ও জলবদ্ধতা এড়ানো",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_root_collar_wilt",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_root_collar_wilt",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_anthracnose_rot"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/lentil?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Fabaceae_%28seeds%2920100315_02.jpg",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/4/4c/Fabaceae_%28seeds%2920100315_02.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/9/9d/Fabaceae_%28seeds%2920100315_03.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/8/8e/Fabaceae_%28seeds%2920100315_04.jpg"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/lentil?_a=BAMASyhK0"
     ]
   },
   {
@@ -1419,7 +1419,7 @@
         "nameBn": "বীজ বপন",
         "dayStart": 1,
         "dayEnd": 10,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925163/smart-krishi-ai/land-prep/land_prep_jute_field?_a=BAMASyhK0",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_jute_field",
         "guidanceBn": "পাট (তোষা) চাষের প্রথম ধাপে (1–10 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -1427,7 +1427,7 @@
         "nameBn": "নিড়ানি ও চারা পাতলা করা",
         "dayStart": 11,
         "dayEnd": 35,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/carrot-lp-1?_a=BAMASyl40",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (11–35 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -1435,7 +1435,7 @@
         "nameBn": "দ্রুত বৃদ্ধি ও সার উপরিপ্রয়োগ",
         "dayStart": 36,
         "dayEnd": 85,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/carrot-lp-1?_a=BAMASyl40",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (36–85 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -1452,19 +1452,19 @@
         "nameBn": "বিছা পোকা (Hairy Caterpillar)",
         "symptomsBn": "দলবদ্ধভাবে পাতা খেয়ে ফেলা",
         "ipmBn": "আক্রান্ত পাতা সংগ্রহ করে ধ্বংস করা",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/A_Hairy_Caterpillar_on_Dava._-_geograph.org.uk_-_547376.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_caterpillar_borer",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/3/3f/A_Hairy_Caterpillar_on_Dava._-_geograph.org.uk_-_547376.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/7/75/Hairy_Caterpillar_-_geograph.org.uk_-_1520339.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_caterpillar_borer",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_brinjal_borer"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/jute?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925163/smart-krishi-ai/land-prep/land_prep_jute_field?_a=BAMASyhK0",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_jute_field",
     "landPreparationImages": [
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925163/smart-krishi-ai/land-prep/land_prep_jute_field?_a=BAMASyhK0",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/carrot-lp-1?_a=BAMASyl40",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis?_a=BAMASyhK0"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_jute_field",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/jute?_a=BAMASyhK0"
     ]
   },
   {
@@ -1568,7 +1568,7 @@
         "nameBn": "বীজতলা ও চারা রোপণ",
         "dayStart": 1,
         "dayEnd": 35,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Biggle_garden_book%3B_vegetables%2C_small_fruits_and_flowers_for_pleasure_and_profit_%281908%29_%2814598144830%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_brinjal_field",
         "guidanceBn": "বেগুন চাষের প্রথম ধাপে (1–35 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -1576,7 +1576,7 @@
         "nameBn": "বৃদ্ধি ও সার প্রয়োগ",
         "dayStart": 36,
         "dayEnd": 70,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/papaya-lp-2?_a=BAMASyl40",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (36–70 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -1593,19 +1593,19 @@
         "nameBn": "ডগা ও ফল ছিদ্রকারী পোকা (BSFB)",
         "symptomsBn": "ডগা নেতিয়ে পড়া ও ফলে ছিদ্র",
         "ipmBn": "সেক্স ফেরোমন ফাঁদ, আক্রান্ত ডগা/ফল কেটে ফেলা ও জৈব দমন",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_brinjal_borer",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_brinjal_borer",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_caterpillar_borer"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/brinjal?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Biggle_garden_book%3B_vegetables%2C_small_fruits_and_flowers_for_pleasure_and_profit_%281908%29_%2814598144830%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_brinjal_field",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/1/17/Biggle_garden_book%3B_vegetables%2C_small_fruits_and_flowers_for_pleasure_and_profit_%281908%29_%2814598144830%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/papaya-lp-2?_a=BAMASyl40",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925162/smart-krishi-ai/land-prep/land_prep_taro_field?_a=BAMASyhK0"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_brinjal_field",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/brinjal?_a=BAMASyhK0"
     ]
   },
   {
@@ -1698,7 +1698,7 @@
         "nameBn": "চারা ও রোপণ",
         "dayStart": 1,
         "dayEnd": 35,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/The_Chilli_Pepper_-_geograph.org.uk_-_294541.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "মরিচ / কাঁচামরিচ চাষের প্রথম ধাপে (1–35 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -1706,7 +1706,7 @@
         "nameBn": "ফুল ও ফল ধরা",
         "dayStart": 36,
         "dayEnd": 75,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/Chilli_Lily%2C_The_Sidings%2C_Sign_-_geograph.org.uk_-_1096919.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_brinjal_field",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (36–75 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -1723,19 +1723,19 @@
         "nameBn": "অ্যানথ্রাকনোজ / পচা রোগ",
         "symptomsBn": "ফলে কালো ডেবে যাওয়া দাগ",
         "ipmBn": "রোগমুক্ত বীজ ও পানি নিষ্কাশন",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Yellow_curl_leaf_disease_Pj_IMG_3163.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_anthracnose_rot",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/c/c2/Yellow_curl_leaf_disease_Pj_IMG_3163.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/1/19/Yellow_curl_leaf_disease_Pj_IMG_3162.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_anthracnose_rot",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_leaf_spot_mildew"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/chilli?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/The_Chilli_Pepper_-_geograph.org.uk_-_294541.jpg",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/f/f6/The_Chilli_Pepper_-_geograph.org.uk_-_294541.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/6/66/Chilli_Lily%2C_The_Sidings%2C_Sign_-_geograph.org.uk_-_1096919.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/a/a1/Chilli_Lily%2C_The_Sidings_-_geograph.org.uk_-_1096918.jpg"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_brinjal_field",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/chilli?_a=BAMASyhK0"
     ]
   },
   {
@@ -1830,7 +1830,7 @@
         "nameBn": "চারা/তেউড় রোপণ",
         "dayStart": 1,
         "dayEnd": 30,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Bananagrams-game.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_banana_pit",
         "guidanceBn": "কলা চাষের প্রথম ধাপে (1–30 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -1838,7 +1838,7 @@
         "nameBn": "পাতা ও কাণ্ড বৃদ্ধি",
         "dayStart": 31,
         "dayEnd": 180,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Kadalikkula.JPG",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (31–180 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -1855,19 +1855,19 @@
         "nameBn": "পানামা রোগ (Panama Wilt)",
         "symptomsBn": "পুরাতন পাতা হলুদ হয়ে ভেঙে ঝুলে পড়া",
         "ipmBn": "রোগমুক্ত টিস্যু কালচার চারা ও সুনিষ্কাশিত জমি",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_banana_panama_wilt",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_banana_panama_wilt",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_root_collar_wilt"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/banana?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Bananagrams-game.jpg",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_banana_pit",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/c/cf/Bananagrams-game.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/a/a7/Kadalikkula.JPG",
-      "https://upload.wikimedia.org/wikipedia/commons/3/31/Cavendish_banana_from_Maracaibo.jpg"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_banana_pit",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/banana?_a=BAMASyhK0"
     ]
   },
   {
@@ -1966,7 +1966,7 @@
         "nameBn": "মুকুল আসা ও পরাগায়ন (জানু-ফেব্রু)",
         "dayStart": 1,
         "dayEnd": 45,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Mangifera_indica_0005.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_mango_orchard",
         "guidanceBn": "আম চাষের প্রথম ধাপে (1–45 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -1974,7 +1974,7 @@
         "nameBn": "গুটি বাঁধা ও সেচ",
         "dayStart": 46,
         "dayEnd": 95,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Sofeda_fol.JPG",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_banana_pit",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (46–95 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -1991,19 +1991,19 @@
         "nameBn": "আমের হপার পোকা (Mango Hopper)",
         "symptomsBn": "মুকুলের রস চুষে মধুঝরা ও কালো ছত্রাক",
         "ipmBn": "বাগান পরিষ্কার রাখা ও মুকুল ফোটার আগে-পরে অনুমোদিত ব্যবস্থাপনা",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_aphid_whitefly",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_aphid_whitefly",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_mosaic_yellow_vein"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/mango?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Mangifera_indica_0005.jpg",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_mango_orchard",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/a/a1/Mangifera_indica_0005.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/e/e0/Sofeda_fol.JPG",
-      "https://upload.wikimedia.org/wikipedia/commons/c/c7/Mango_tree_flowers%2C_Umaria_district%2C_MP%2C_India.jpg"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_mango_orchard",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_banana_pit",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/mango?_a=BAMASyhK0"
     ]
   },
   {
@@ -2102,7 +2102,7 @@
         "nameBn": "বপন ও গজানো",
         "dayStart": 1,
         "dayEnd": 12,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Victorian_walled_garden_and_sweet_pea_trials%2C_Bellahouston_Park_-_geograph.org.uk_-_542470.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth",
         "guidanceBn": "মটরশুঁটি চাষের প্রথম ধাপে (1–12 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -2110,7 +2110,7 @@
         "nameBn": "ফুল ও শুঁটি বাঁধা",
         "dayStart": 35,
         "dayEnd": 65,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Winter_Field_Peas%2C_Lathyrus_hirsutus.JPG",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (35–65 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -2127,19 +2127,19 @@
         "nameBn": "পাউডারি মিলডিউ",
         "symptomsBn": "পাতায় সাদা পাউডারের আবরণ",
         "ipmBn": "সুষম সার ও সালফার স্প্রে (অনুমোদিত)",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_leaf_spot_mildew",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_leaf_spot_mildew",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_late_blight"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/peas?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Victorian_walled_garden_and_sweet_pea_trials%2C_Bellahouston_Park_-_geograph.org.uk_-_542470.jpg",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/3/38/Victorian_walled_garden_and_sweet_pea_trials%2C_Bellahouston_Park_-_geograph.org.uk_-_542470.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/6/65/Winter_Field_Peas%2C_Lathyrus_hirsutus.JPG",
-      "https://upload.wikimedia.org/wikipedia/commons/f/f2/Annual_catalogue_of_Jos._F._Dickmann%27s_high-class_garden%2C_field_and_lfower_seeds_-_seed%2C_grain%2C_implements_and_fertilizers_of_all_kinds_%281896%29_%2818426209701%29.jpg"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/peas?_a=BAMASyhK0"
     ]
   },
   {
@@ -2239,7 +2239,7 @@
         "nameBn": "বীজ বপন",
         "dayStart": 1,
         "dayEnd": 10,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Sesame_onigiri_closeup_Elijah.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth",
         "guidanceBn": "তিল চাষের প্রথম ধাপে (1–10 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -2247,7 +2247,7 @@
         "nameBn": "ফুল ও ফল গঠন",
         "dayStart": 35,
         "dayEnd": 70,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Umeboshi_on_rice_topped_with_sesame_by_tasteful_tn.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (35–70 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -2264,19 +2264,19 @@
         "nameBn": "কাণ্ড পচা ও ফাইলোডি",
         "symptomsBn": "কাণ্ডে কালো দাগ বা ফুল পাতার মতো হওয়া",
         "ipmBn": "রোগমুক্ত বীজ ও আক্রান্ত গাছ অপসারণ",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_mosaic_yellow_vein",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_mosaic_yellow_vein",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_tomato_leaf_curl"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917178/smart-krishi-ai/crops/sesame?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Sesame_onigiri_closeup_Elijah.jpg",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/e/e8/Sesame_onigiri_closeup_Elijah.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/9/9e/Umeboshi_on_rice_topped_with_sesame_by_tasteful_tn.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/d/d8/Sesame_Field_20020400_1.jpg"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917178/smart-krishi-ai/crops/sesame?_a=BAMASyhK0"
     ]
   },
   {
@@ -2375,7 +2375,7 @@
         "nameBn": "কোয়া রোপণ",
         "dayStart": 1,
         "dayEnd": 15,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Abalone_at_Quay.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_onion_field",
         "guidanceBn": "রসুন চাষের প্রথম ধাপে (1–15 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -2383,7 +2383,7 @@
         "nameBn": "কোয়া গঠন ও মালচিং",
         "dayStart": 45,
         "dayEnd": 105,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/20171027-AMS-LSC-1240_%2824215595348%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (45–105 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -2400,19 +2400,19 @@
         "nameBn": "পার্পল ব্লচ ও স্টেমফাইলিয়াম",
         "symptomsBn": "পাতায় সাদা-বেগুনি দাগ",
         "ipmBn": "সুষম পটাশ ও পানি নিষ্কাশন",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/Allium_sativum_-_White_rot_%28Stromatinia_cepivora%29_-_Elizabeth_Bush.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/onion-purple-blotch-v2",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/5/50/Allium_sativum_-_White_rot_%28Stromatinia_cepivora%29_-_Elizabeth_Bush.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/onion-purple-blotch-v2",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_onion_purple_blotch"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917181/smart-krishi-ai/crops/garlic?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Abalone_at_Quay.jpg",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_onion_field",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/a/a2/Abalone_at_Quay.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/e/e8/20171027-AMS-LSC-1240_%2824215595348%29.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/1/11/20171027-AMS-LSC-0200_%2826291945419%29.jpg"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_onion_field",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917181/smart-krishi-ai/crops/garlic?_a=BAMASyhK0"
     ]
   },
   {
@@ -2511,7 +2511,7 @@
         "nameBn": "কন্দ রোপণ ও মালচিং",
         "dayStart": 1,
         "dayEnd": 35,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Ingwer.4311.JPG",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_ginger_field",
         "guidanceBn": "আদা চাষের প্রথম ধাপে (1–35 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -2519,7 +2519,7 @@
         "nameBn": "কুশি ও কন্দ বৃদ্ধি",
         "dayStart": 36,
         "dayEnd": 180,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Ingwer.4331.JPG",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (36–180 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -2536,19 +2536,19 @@
         "nameBn": "কন্দ পচা (Rhizome Rot)",
         "symptomsBn": "পাতা হলুদ হয়ে গোড়া পচে যাওয়া",
         "ipmBn": "রোগমুক্ত বীজ শোধন, উঁচু বেড ও ট্রাইকো-কম্পোস্ট",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Convallaria_rhizom.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_root_collar_wilt",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/a/ac/Convallaria_rhizom.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/3/39/Convallaria_rhizom_num.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_root_collar_wilt",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_anthracnose_rot"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917182/smart-krishi-ai/crops/ginger?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Ingwer.4311.JPG",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_ginger_field",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/2/27/Ingwer.4311.JPG",
-      "https://upload.wikimedia.org/wikipedia/commons/c/c5/Ingwer.4331.JPG",
-      "https://upload.wikimedia.org/wikipedia/commons/e/e1/Ingwer.4336.JPG"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_ginger_field",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917182/smart-krishi-ai/crops/ginger?_a=BAMASyhK0"
     ]
   },
   {
@@ -2647,7 +2647,7 @@
         "nameBn": "কন্দ রোপণ",
         "dayStart": 1,
         "dayEnd": 30,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/Turmeric_Gold_-_geograph.org.uk_-_1344920.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_turmeric_field",
         "guidanceBn": "হলুদ চাষের প্রথম ধাপে (1–30 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -2655,7 +2655,7 @@
         "nameBn": "ঝাড় ও কন্দ বৃদ্ধি",
         "dayStart": 31,
         "dayEnd": 190,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Turmeric_field.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (31–190 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -2672,19 +2672,19 @@
         "nameBn": "পাতা ঝলসানো (Leaf Blotch)",
         "symptomsBn": "পাতায় বাদামী-হলুদ দাগ",
         "ipmBn": "রোগমুক্ত কন্দ ও বাগান পরিষ্কার রাখা",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/potato-d1-1",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/potato-d1-1",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_late_blight"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917184/smart-krishi-ai/crops/turmeric?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/Turmeric_Gold_-_geograph.org.uk_-_1344920.jpg",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_turmeric_field",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/7/70/Turmeric_Gold_-_geograph.org.uk_-_1344920.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/f/fb/Turmeric_field.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/5/57/A_healthy_turmeric_field.jpg"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_turmeric_field",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917184/smart-krishi-ai/crops/turmeric?_a=BAMASyhK0"
     ]
   },
   {
@@ -2775,7 +2775,7 @@
         "nameBn": "লতা রোপণ",
         "dayStart": 1,
         "dayEnd": 15,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/126Pulo%2C_San_Rafael%2C_Bulacan_Landmarks_12.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_sweet_potato",
         "guidanceBn": "মিষ্টি আলু চাষের প্রথম ধাপে (1–15 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -2783,7 +2783,7 @@
         "nameBn": "কন্দ গঠন",
         "dayStart": 45,
         "dayEnd": 100,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/126Pulo%2C_San_Rafael%2C_Bulacan_Landmarks_10.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_potato_ridges",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (45–100 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -2800,19 +2800,19 @@
         "nameBn": "উইভিল পোকা (Weevil)",
         "symptomsBn": "আলুতে ছিদ্র ও তিতা স্বাদ",
         "ipmBn": "ভেলিতে মাটি তুলে ঢেকে রাখা ও ফেরোমন ফাঁদ",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Abaxial_sweetpotato_leaf_with_leaf_miners.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_cucurbit_fruit_fly",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/6/67/Abaxial_sweetpotato_leaf_with_leaf_miners.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/7/71/Sweet_potato_plant_with_leaf_miner_damage.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_cucurbit_fruit_fly",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_brinjal_borer"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/sweet-potato?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/126Pulo%2C_San_Rafael%2C_Bulacan_Landmarks_12.jpg",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_sweet_potato",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/f/ff/126Pulo%2C_San_Rafael%2C_Bulacan_Landmarks_12.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/2/22/126Pulo%2C_San_Rafael%2C_Bulacan_Landmarks_10.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/0/01/126Pulo%2C_San_Rafael%2C_Bulacan_Landmarks_20.jpg"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_sweet_potato",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_potato_ridges",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/sweet-potato?_a=BAMASyhK0"
     ]
   },
   {
@@ -2912,7 +2912,7 @@
         "nameBn": "চারা তৈরি ও রোপণ",
         "dayStart": 1,
         "dayEnd": 30,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925168/smart-krishi-ai/land-prep/land_prep_cabbage_crop?_a=BAMASyhK0",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_cabbage_crop",
         "guidanceBn": "ফুলকপি চাষের প্রথম ধাপে (1–30 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -2920,7 +2920,7 @@
         "nameBn": "ফুল গঠন ও বোরন ব্যবস্থাপনা",
         "dayStart": 31,
         "dayEnd": 65,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis?_a=BAMASyhK0",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (31–65 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -2937,19 +2937,19 @@
         "nameBn": "ব্ল্যাক রট ও ডায়মন্ড ব্যাক মথ",
         "symptomsBn": "পাতার কিনারা হলুদ ভি-আকৃতি ও পোকা পাতা খাওয়া",
         "ipmBn": "সুষম বোরন-মলিবডেনাম ও ফেরোমন/জৈব দমন",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Blumenkohl-4-Hagelschaden-Josef_Schlaghecken.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_caterpillar_borer",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/0/0e/Blumenkohl-4-Hagelschaden-Josef_Schlaghecken.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/9/95/Blumenkohl-5-Hagelschaden-Josef_Schlaghecken.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_caterpillar_borer",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_brinjal_borer"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/cauliflower?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925168/smart-krishi-ai/land-prep/land_prep_cabbage_crop?_a=BAMASyhK0",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_cabbage_crop",
     "landPreparationImages": [
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925168/smart-krishi-ai/land-prep/land_prep_cabbage_crop?_a=BAMASyhK0",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis?_a=BAMASyhK0",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/papaya-lp-1?_a=BAMASyl40"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_cabbage_crop",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/cauliflower?_a=BAMASyhK0"
     ]
   },
   {
@@ -3049,7 +3049,7 @@
         "nameBn": "চারা রোপণ",
         "dayStart": 1,
         "dayEnd": 25,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Mixed_cultivation_on_Rorke%27s_Drift_Farm_-_geograph.org.uk_-_236795.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_cabbage_crop",
         "guidanceBn": "বাঁধাকপি চাষের প্রথম ধাপে (1–25 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -3057,7 +3057,7 @@
         "nameBn": "মাথা বাঁধা",
         "dayStart": 40,
         "dayEnd": 75,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Catalogue_of_flower_and_vegetable_seeds%2C_gladiolus%2C_lilies%2C_and_summer_flowering_bulbs%2C_with_instructions_for_their_cultivation_%281872%29_%2820586536521%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (40–75 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -3074,19 +3074,19 @@
         "nameBn": "লেদা পোকা ও জাব পোকা",
         "symptomsBn": "পাতায় ছিদ্র",
         "ipmBn": "হলুদ আঠালো ফাঁদ ও নিয়মিত পর্যবেক্ষণ",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_caterpillar_borer",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_caterpillar_borer",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_brinjal_borer"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/cabbage?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Mixed_cultivation_on_Rorke%27s_Drift_Farm_-_geograph.org.uk_-_236795.jpg",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_cabbage_crop",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/a/af/Mixed_cultivation_on_Rorke%27s_Drift_Farm_-_geograph.org.uk_-_236795.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/b/bd/Catalogue_of_flower_and_vegetable_seeds%2C_gladiolus%2C_lilies%2C_and_summer_flowering_bulbs%2C_with_instructions_for_their_cultivation_%281872%29_%2820586536521%29.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/f/ff/Catalogue_of_flower_and_vegetable_seeds%2C_gladiolus%2C_lilies%2C_and_summer_flowering_bulbs%2C_with_instructions_for_their_cultivation_%281872%29_%2820571010582%29.jpg"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_cabbage_crop",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/cabbage?_a=BAMASyhK0"
     ]
   },
   {
@@ -3177,7 +3177,7 @@
         "nameBn": "চারা রোপণ",
         "dayStart": 1,
         "dayEnd": 20,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925168/smart-krishi-ai/land-prep/land_prep_cabbage_crop?_a=BAMASyhK0",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_cabbage_crop",
         "guidanceBn": "ওলকপি চাষের প্রথম ধাপে (1–20 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -3185,7 +3185,7 @@
         "nameBn": "ওল মোটা হওয়া",
         "dayStart": 21,
         "dayEnd": 50,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth?_a=BAMASyhK0",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (21–50 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -3202,19 +3202,19 @@
         "nameBn": "গোড়া পচা",
         "symptomsBn": "চারা ঢলে পড়া",
         "ipmBn": "পানি নিষ্কাশন ও বীজ শোধন",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Aphids_on_kohlrabi_leaf.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_root_collar_wilt",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/a/a1/Aphids_on_kohlrabi_leaf.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/d/d6/Kohlrabi_Pseudomonas_syringae-XCC-Erwinia_rhapontici--Dana_Veldhoff.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_root_collar_wilt",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_anthracnose_rot"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/kohlrabi?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925168/smart-krishi-ai/land-prep/land_prep_cabbage_crop?_a=BAMASyhK0",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_cabbage_crop",
     "landPreparationImages": [
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925168/smart-krishi-ai/land-prep/land_prep_cabbage_crop?_a=BAMASyhK0",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth?_a=BAMASyhK0",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/carrot-lp-1?_a=BAMASyl40"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_cabbage_crop",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/kohlrabi?_a=BAMASyhK0"
     ]
   },
   {
@@ -3315,7 +3315,7 @@
         "nameBn": "বীজ বপন",
         "dayStart": 1,
         "dayEnd": 7,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth?_a=BAMASyhK0",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_carrot_seedlings",
         "guidanceBn": "মুলা চাষের প্রথম ধাপে (1–7 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -3323,7 +3323,7 @@
         "nameBn": "মূল মোটা হওয়া",
         "dayStart": 15,
         "dayEnd": 42,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/papaya-lp-1?_a=BAMASyl40",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (15–42 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -3340,19 +3340,19 @@
         "nameBn": "সাদা মরিচা ও জাব পোকা",
         "symptomsBn": "পাতায় সাদা ফোসকা",
         "ipmBn": "সঠিক সময়ে বপন ও আগাছা দমন",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_aphid_whitefly",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_aphid_whitefly",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_mosaic_yellow_vein"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/radish?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth?_a=BAMASyhK0",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_carrot_seedlings",
     "landPreparationImages": [
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth?_a=BAMASyhK0",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/papaya-lp-1?_a=BAMASyl40",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/papaya-lp-2?_a=BAMASyl40"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_carrot_seedlings",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/radish?_a=BAMASyhK0"
     ]
   },
   {
@@ -3443,7 +3443,7 @@
         "nameBn": "বপন ও পাতলা করা",
         "dayStart": 1,
         "dayEnd": 25,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/carrot-lp-1?_a=BAMASyl40",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/carrot-lp-1",
         "guidanceBn": "গাজর চাষের প্রথম ধাপে (1–25 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -3451,7 +3451,7 @@
         "nameBn": "মূল ও রঙ গঠন",
         "dayStart": 26,
         "dayEnd": 75,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Field_of_carrots_-_geograph.org.uk_-_407772.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_carrot_seedlings",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (26–75 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -3468,19 +3468,19 @@
         "nameBn": "লিফ ব্লাইট",
         "symptomsBn": "পাতায় বাদামী দাগ",
         "ipmBn": "শস্য পর্যায় ও জৈব সার",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/potato-d1-1",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/potato-d1-1",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_late_blight"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/carrot?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/carrot-lp-1?_a=BAMASyl40",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/carrot-lp-1",
     "landPreparationImages": [
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/carrot-lp-1?_a=BAMASyl40",
-      "https://upload.wikimedia.org/wikipedia/commons/f/f8/Field_of_carrots_-_geograph.org.uk_-_407772.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/d/d6/A_field_of_carrots_-_geograph.org.uk_-_486028.jpg"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/carrot-lp-1",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_carrot_seedlings",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed"
     ]
   },
   {
@@ -3571,7 +3571,7 @@
         "nameBn": "বীজ বপন",
         "dayStart": 1,
         "dayEnd": 10,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Catalogue_of_flower_and_vegetable_seeds%2C_gladiolus%2C_lilies%2C_and_summer_flowering_bulbs%2C_with_instructions_for_their_cultivation_%281872%29_%2819959091863%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_carrot_seedlings",
         "guidanceBn": "শালগম চাষের প্রথম ধাপে (1–10 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -3579,7 +3579,7 @@
         "nameBn": "শালগম বৃদ্ধি",
         "dayStart": 20,
         "dayEnd": 50,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/On_the_cultivation_of_flax%3B_the_fattening_of_cattle_with_native_produce%3B_box-feeding%3B_and_summer-grazing_%281847%29_%2814779536595%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (20–50 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -3596,19 +3596,19 @@
         "nameBn": "ডাউনি মিলডিউ",
         "symptomsBn": "পাতায় হলদে দাগ",
         "ipmBn": "সুষম সার ও পানি নিষ্কাশন",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_leaf_spot_mildew",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_leaf_spot_mildew",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_late_blight"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/turnip?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Catalogue_of_flower_and_vegetable_seeds%2C_gladiolus%2C_lilies%2C_and_summer_flowering_bulbs%2C_with_instructions_for_their_cultivation_%281872%29_%2819959091863%29.jpg",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_carrot_seedlings",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/2/2f/Catalogue_of_flower_and_vegetable_seeds%2C_gladiolus%2C_lilies%2C_and_summer_flowering_bulbs%2C_with_instructions_for_their_cultivation_%281872%29_%2819959091863%29.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/1/18/On_the_cultivation_of_flax%3B_the_fattening_of_cattle_with_native_produce%3B_box-feeding%3B_and_summer-grazing_%281847%29_%2814779536595%29.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/c/ca/Catalogue_of_flower_and_vegetable_seeds%2C_gladiolus%2C_lilies%2C_and_summer_flowering_bulbs%2C_with_instructions_for_their_cultivation_%281872%29_%2820553757406%29.jpg"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_carrot_seedlings",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/turnip?_a=BAMASyhK0"
     ]
   },
   {
@@ -3711,7 +3711,7 @@
         "nameBn": "মাদা তৈরি ও বপন",
         "dayStart": 1,
         "dayEnd": 12,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Pumpkin.JPG",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
         "guidanceBn": "মিষ্টি কুমড়া চাষের প্রথম ধাপে (1–12 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -3719,7 +3719,7 @@
         "nameBn": "লতা ও পরাগায়ন",
         "dayStart": 35,
         "dayEnd": 70,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Biosolid.pumpkin.row.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (35–70 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -3736,19 +3736,19 @@
         "nameBn": "ফলের মাছি পোকা (Fruit Fly)",
         "symptomsBn": "কচি ফলে পোকা ধরে পচে যাওয়া",
         "ipmBn": "কিউ-ল্যুর ফেরোমন ফাঁদ ও বিষটোপ",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_cucurbit_fruit_fly",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_cucurbit_fruit_fly",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_brinjal_borer"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/pumpkin?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Pumpkin.JPG",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/7/75/Pumpkin.JPG",
-      "https://upload.wikimedia.org/wikipedia/commons/8/84/Biosolid.pumpkin.row.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/d/dd/Giant_Pumpkin_Seedlings.jpg"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/pumpkin?_a=BAMASyhK0"
     ]
   },
   {
@@ -3842,7 +3842,7 @@
         "nameBn": "বপন ও মাচা",
         "dayStart": 1,
         "dayEnd": 20,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/American_homes_and_gardens_%281909%29_%2818155889285%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
         "guidanceBn": "চাল কুমড়া চাষের প্রথম ধাপে (1–20 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -3850,7 +3850,7 @@
         "nameBn": "ফুল ও জালি পড়া",
         "dayStart": 40,
         "dayEnd": 75,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925168/smart-krishi-ai/land-prep/land_prep_cabbage_crop?_a=BAMASyhK0",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (40–75 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -3867,19 +3867,19 @@
         "nameBn": "মাছি পোকা",
         "symptomsBn": "ফল পচা",
         "ipmBn": "ফেরোমন ফাঁদ ও ব্যাগিং",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_cucurbit_fruit_fly",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_cucurbit_fruit_fly",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_brinjal_borer"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917197/smart-krishi-ai/crops/ash-gourd?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/American_homes_and_gardens_%281909%29_%2818155889285%29.jpg",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/d/d0/American_homes_and_gardens_%281909%29_%2818155889285%29.jpg",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925168/smart-krishi-ai/land-prep/land_prep_cabbage_crop?_a=BAMASyhK0",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth?_a=BAMASyhK0"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917197/smart-krishi-ai/crops/ash-gourd?_a=BAMASyhK0"
     ]
   },
   {
@@ -3973,7 +3973,7 @@
         "nameBn": "বপন ও মাচা",
         "dayStart": 1,
         "dayEnd": 20,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Beckert%27s_garden_field_and_flower_seeds_%281897%29_%2819736885984%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
         "guidanceBn": "চিচিঙ্গা চাষের প্রথম ধাপে (1–20 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -3990,19 +3990,19 @@
         "nameBn": "মাছি পোকা ও লাল পামকিন বিটল",
         "symptomsBn": "চারা ও ফল ছিদ্র",
         "ipmBn": "ফেরোমন ফাঁদ ও চারা জাল দিয়ে ঢাকা",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_cucurbit_fruit_fly",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_cucurbit_fruit_fly",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_brinjal_borer"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917199/smart-krishi-ai/crops/snake-gourd?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Beckert%27s_garden_field_and_flower_seeds_%281897%29_%2819736885984%29.jpg",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/7/7d/Beckert%27s_garden_field_and_flower_seeds_%281897%29_%2819736885984%29.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/1/1f/Catalogue_of_seeds%2C_agricultural_and_horticultural_supplies_and_guide_for_the_garden%2C_field_and_farm_%281895%29_%2814579382479%29.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/1/1f/Thichosanthes_cucumerina%2C_the_snake_gourds%2C_variable_fruit_shapes_and_colors_as_seen_in_cultivation.jpg"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917199/smart-krishi-ai/crops/snake-gourd?_a=BAMASyhK0"
     ]
   },
   {
@@ -4096,7 +4096,7 @@
         "nameBn": "বপন ও মাচা",
         "dayStart": 1,
         "dayEnd": 20,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis?_a=BAMASyhK0",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
         "guidanceBn": "ধুন্দল চাষের প্রথম ধাপে (1–20 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -4113,19 +4113,19 @@
         "nameBn": "পাউডারি মিলডিউ ও মাছি পোকা",
         "symptomsBn": "পাতা সাদা ও ফলে পোকা",
         "ipmBn": "ফেরোমন ফাঁদ",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_cucurbit_fruit_fly",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_cucurbit_fruit_fly",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_brinjal_borer"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917200/smart-krishi-ai/crops/sponge-gourd?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis?_a=BAMASyhK0",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
     "landPreparationImages": [
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis?_a=BAMASyhK0",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925162/smart-krishi-ai/land-prep/land_prep_taro_field?_a=BAMASyhK0",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925163/smart-krishi-ai/land-prep/land_prep_jute_field?_a=BAMASyhK0"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917200/smart-krishi-ai/crops/sponge-gourd?_a=BAMASyhK0"
     ]
   },
   {
@@ -4227,7 +4227,7 @@
         "nameBn": "বীজ গজানো ও রোপণ",
         "dayStart": 1,
         "dayEnd": 15,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Vegetables_shop_in_Dhaka.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
         "guidanceBn": "করলা চাষের প্রথম ধাপে (1–15 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -4235,7 +4235,7 @@
         "nameBn": "লতা ও মাচায় তোলা",
         "dayStart": 16,
         "dayEnd": 45,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth?_a=BAMASyhK0",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (16–45 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -4252,19 +4252,19 @@
         "nameBn": "ফলের মাছি পোকা ও ডাউনি মিলডিউ",
         "symptomsBn": "ফল পচে যাওয়া ও পাতায় হলুদ দাগ",
         "ipmBn": "কিউ-ল্যুর ফেরোমন ফাঁদ ও হলুদ আঠালো ফাঁদ",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_cucurbit_fruit_fly",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_cucurbit_fruit_fly",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_brinjal_borer"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917193/smart-krishi-ai/crops/bitter-gourd?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Vegetables_shop_in_Dhaka.jpg",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/5/5b/Vegetables_shop_in_Dhaka.jpg",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth?_a=BAMASyhK0",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/carrot-lp-1?_a=BAMASyl40"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917193/smart-krishi-ai/crops/bitter-gourd?_a=BAMASyhK0"
     ]
   },
   {
@@ -4358,7 +4358,7 @@
         "nameBn": "বপন ও গজানো",
         "dayStart": 1,
         "dayEnd": 12,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis?_a=BAMASyhK0",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
         "guidanceBn": "উচ্ছে চাষের প্রথম ধাপে (1–12 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -4375,19 +4375,19 @@
         "nameBn": "মাছি পোকা",
         "symptomsBn": "কচি উচ্ছে হলুদ হয়ে পচে যাওয়া",
         "ipmBn": "ফেরোমন ফাঁদ ব্যবহার",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_cucurbit_fruit_fly",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_cucurbit_fruit_fly",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_brinjal_borer"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917194/smart-krishi-ai/crops/uchhe?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis?_a=BAMASyhK0",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
     "landPreparationImages": [
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis?_a=BAMASyhK0",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/papaya-lp-1?_a=BAMASyl40",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/papaya-lp-2?_a=BAMASyl40"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917194/smart-krishi-ai/crops/uchhe?_a=BAMASyhK0"
     ]
   },
   {
@@ -4480,7 +4480,7 @@
         "nameBn": "কন্দ রোপণ ও মাচা",
         "dayStart": 1,
         "dayEnd": 25,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis?_a=BAMASyhK0",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
         "guidanceBn": "কাঁকরোল চাষের প্রথম ধাপে (1–25 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -4497,19 +4497,19 @@
         "nameBn": "ইপিল্যাকনা বিটল ও মাছি পোকা",
         "symptomsBn": "পাতার জালি কেটে ফেলা",
         "ipmBn": "হাত-বাছাই ও ফেরোমন ফাঁদ",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_cucurbit_fruit_fly",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_cucurbit_fruit_fly",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_brinjal_borer"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/teasle-gourd?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis?_a=BAMASyhK0",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
     "landPreparationImages": [
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis?_a=BAMASyhK0",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925163/smart-krishi-ai/land-prep/land_prep_jute_field?_a=BAMASyhK0",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925168/smart-krishi-ai/land-prep/land_prep_cabbage_crop?_a=BAMASyhK0"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/teasle-gourd?_a=BAMASyhK0"
     ]
   },
   {
@@ -4613,7 +4613,7 @@
         "nameBn": "বপন ও মাচা",
         "dayStart": 1,
         "dayEnd": 15,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis?_a=BAMASyhK0",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
         "guidanceBn": "শসা চাষের প্রথম ধাপে (1–15 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -4621,7 +4621,7 @@
         "nameBn": "ফল ধরা ও সেচ",
         "dayStart": 30,
         "dayEnd": 44,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/carrot-lp-1?_a=BAMASyl40",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (30–44 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -4638,19 +4638,19 @@
         "nameBn": "ডাউনি মিলডিউ ও সাদা মাছি",
         "symptomsBn": "পাতায় কোণাকৃতি হলুদ দাগ",
         "ipmBn": "হলুদ আঠালো ফাঁদ ও অনুমোদিত ব্যবস্থা",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Angular_leaf_spot_of_cucumber_5359665.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_aphid_whitefly",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/d/df/Angular_leaf_spot_of_cucumber_5359665.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/b/b4/Salat_Gurkenmosaivirus--_Gerhard_Bedlan.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_aphid_whitefly",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_mosaic_yellow_vein"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/cucumber?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis?_a=BAMASyhK0",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
     "landPreparationImages": [
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis?_a=BAMASyhK0",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/carrot-lp-1?_a=BAMASyl40",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/papaya-lp-1?_a=BAMASyl40"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/cucumber?_a=BAMASyhK0"
     ]
   },
   {
@@ -4744,7 +4744,7 @@
         "nameBn": "বপন ও গজানো",
         "dayStart": 1,
         "dayEnd": 12,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis?_a=BAMASyhK0",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
         "guidanceBn": "খিরা চাষের প্রথম ধাপে (1–12 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -4761,19 +4761,19 @@
         "nameBn": "ডাউনি মিলডিউ",
         "symptomsBn": "পাতায় হলুদ দাগ",
         "ipmBn": "সুষম পটাশ ও পরিমিত সেচ",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_leaf_spot_mildew",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_leaf_spot_mildew",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_late_blight"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917195/smart-krishi-ai/crops/khira?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis?_a=BAMASyhK0",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
     "landPreparationImages": [
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis?_a=BAMASyhK0",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/papaya-lp-2?_a=BAMASyl40",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925162/smart-krishi-ai/land-prep/land_prep_taro_field?_a=BAMASyhK0"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917195/smart-krishi-ai/crops/khira?_a=BAMASyhK0"
     ]
   },
   {
@@ -4877,7 +4877,7 @@
         "nameBn": "বপন ও গজানো",
         "dayStart": 1,
         "dayEnd": 10,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Okra_seedling%2C_hydroponic%2C_7days.JPG",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_okra_field",
         "guidanceBn": "ঢেঁড়স চাষের প্রথম ধাপে (1–10 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -4894,19 +4894,19 @@
         "nameBn": "হলুদ শিরা মোজাইক ভাইরাস (YVMV)",
         "symptomsBn": "পাতার শিরা হলুদ হয়ে যাওয়া",
         "ipmBn": "বারি ঢেঁড়স-১ চাষ ও সাদা মাছি নিয়ন্ত্রণ",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_mosaic_yellow_vein",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_mosaic_yellow_vein",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_tomato_leaf_curl"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/okra?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Okra_seedling%2C_hydroponic%2C_7days.JPG",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_okra_field",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/6/6e/Okra_seedling%2C_hydroponic%2C_7days.JPG",
-      "https://upload.wikimedia.org/wikipedia/commons/b/bd/%E0%B4%B5%E0%B5%86%E0%B4%A3%E0%B5%8D%E0%B4%9F%E0%B4%AF%E0%B5%81%E0%B4%82_%E0%B4%9A%E0%B5%80%E0%B4%B0%E0%B4%AF%E0%B5%81%E0%B4%82.JPG",
-      "https://upload.wikimedia.org/wikipedia/commons/f/f6/%E0%B4%B5%E0%B5%86%E0%B4%A3%E0%B5%8D%E0%B4%9F%E0%B4%95%E0%B5%83%E0%B4%B7%E0%B4%BF_%E0%B4%9F%E0%B5%86%E0%B4%B1%E0%B4%B8%E0%B5%8D%E0%B4%B8%E0%B4%BF%E0%B5%BD_8.JPG"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_okra_field",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/okra?_a=BAMASyhK0"
     ]
   },
   {
@@ -5009,7 +5009,7 @@
         "nameBn": "চারা রোপণ",
         "dayStart": 1,
         "dayEnd": 30,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/papaya-lp-1?_a=BAMASyl40",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/papaya-lp-1",
         "guidanceBn": "পেঁপে চাষের প্রথম ধাপে (1–30 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -5017,7 +5017,7 @@
         "nameBn": "ফুল ও স্ত্রী গাছ বাছাই",
         "dayStart": 65,
         "dayEnd": 110,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/papaya-lp-2?_a=BAMASyl40",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/papaya-lp-2",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (65–110 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -5034,19 +5034,19 @@
         "nameBn": "রিং স্পট ভাইরাস ও গোড়া পচা",
         "symptomsBn": "পাতা ছোট হয়ে কুঁকড়ে যাওয়া",
         "ipmBn": "ভাইরাস আক্রান্ত গাছ তুলে ফেলা ও জাব পোকা দমন",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_papaya_ringspot",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_papaya_ringspot",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_mosaic_yellow_vein"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917186/smart-krishi-ai/crops/papaya?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/papaya-lp-1?_a=BAMASyl40",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/papaya-lp-1",
     "landPreparationImages": [
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/papaya-lp-1?_a=BAMASyl40",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/papaya-lp-2?_a=BAMASyl40",
-      "https://upload.wikimedia.org/wikipedia/commons/2/22/Carica_papaya_seedlings.jpg"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/papaya-lp-1",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/papaya-lp-2",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_papaya_seedling"
     ]
   },
   {
@@ -5141,7 +5141,7 @@
         "nameBn": "তেউড় রোপণ",
         "dayStart": 1,
         "dayEnd": 30,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Some_large-leaved_ornamental_plants_for_the_tropics_%281952%29_%2820354289589%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_banana_pit",
         "guidanceBn": "কাঁচকলা চাষের প্রথম ধাপে (1–30 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -5149,7 +5149,7 @@
         "nameBn": "মোচা ও কাঁদি বের হওয়া",
         "dayStart": 180,
         "dayEnd": 240,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Flore_m%C3%A9dicale_des_Antilles%2C_ou%2C_Trait%C3%A9_des_plantes_usuelles_%288260747495%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (180–240 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -5166,19 +5166,19 @@
         "nameBn": "বিটল ও পানামা রোগ",
         "symptomsBn": "ফলে কালো দাগ",
         "ipmBn": "কাঁদিতে পলিথিন ব্যাগিং (ছিদ্রযুক্ত)",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_banana_panama_wilt",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_banana_panama_wilt",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_root_collar_wilt"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/plantain?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Some_large-leaved_ornamental_plants_for_the_tropics_%281952%29_%2820354289589%29.jpg",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_banana_pit",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/4/40/Some_large-leaved_ornamental_plants_for_the_tropics_%281952%29_%2820354289589%29.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/3/34/Flore_m%C3%A9dicale_des_Antilles%2C_ou%2C_Trait%C3%A9_des_plantes_usuelles_%288260747495%29.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/f/f4/Flore_m%C3%A9dicale_des_Antilles%2C_ou%2C_Trait%C3%A9_des_plantes_usuelles_%288260746399%29.jpg"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_banana_pit",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/plantain?_a=BAMASyhK0"
     ]
   },
   {
@@ -5272,7 +5272,7 @@
         "nameBn": "ডাল/চারা রোপণ",
         "dayStart": 1,
         "dayEnd": 30,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/2191Grasslands%2C_trees%2C_paddy_vegetable_fields_48.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_banana_pit",
         "guidanceBn": "সজনে ডাঁটা চাষের প্রথম ধাপে (1–30 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -5280,7 +5280,7 @@
         "nameBn": "ফুল ও শুঁটি",
         "dayStart": 150,
         "dayEnd": 210,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/2191Grasslands%2C_trees%2C_paddy_vegetable_fields_49.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_mango_orchard",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (150–210 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -5297,19 +5297,19 @@
         "nameBn": "বিছা পোকা",
         "symptomsBn": "কাণ্ডে দলবদ্ধ পোকা",
         "ipmBn": "কাণ্ডে কেরোসিন/সাবান পানি বা ছাই",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_caterpillar_borer",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_caterpillar_borer",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_brinjal_borer"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917188/smart-krishi-ai/crops/drumstick?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/2191Grasslands%2C_trees%2C_paddy_vegetable_fields_48.jpg",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_banana_pit",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/5/55/2191Grasslands%2C_trees%2C_paddy_vegetable_fields_48.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/5/5a/2191Grasslands%2C_trees%2C_paddy_vegetable_fields_49.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/0/07/1569Pugaro_Capulaan%2C_Balungao%2C_Pangasinan_49.jpg"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_banana_pit",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_mango_orchard",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917188/smart-krishi-ai/crops/drumstick?_a=BAMASyhK0"
     ]
   },
   {
@@ -5400,7 +5400,7 @@
         "nameBn": "মুখী রোপণ",
         "dayStart": 1,
         "dayEnd": 20,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925162/smart-krishi-ai/land-prep/land_prep_taro_field?_a=BAMASyhK0",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_taro_field",
         "guidanceBn": "কচু (মুখী কচু) চাষের প্রথম ধাপে (1–20 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -5408,7 +5408,7 @@
         "nameBn": "মুখী গঠন ও মাটি তোলা",
         "dayStart": 60,
         "dayEnd": 140,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/papaya-lp-1?_a=BAMASyl40",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (60–140 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -5425,19 +5425,19 @@
         "nameBn": "পাতা ঝলসানো (Leaf Blight)",
         "symptomsBn": "পাতায় গোল বাদামী পচা দাগ",
         "ipmBn": "সুষম পটাশ ও আক্রান্ত পাতা ছাঁটাই",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Taro_Cladosporium_leaf_spot_%2812227195866%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/potato-d1-1",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/6/6c/Taro_Cladosporium_leaf_spot_%2812227195866%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/23/Taro_skeletonized_leaf_5290e.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/potato-d1-1",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_late_blight"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917202/smart-krishi-ai/crops/taro?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925162/smart-krishi-ai/land-prep/land_prep_taro_field?_a=BAMASyhK0",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_taro_field",
     "landPreparationImages": [
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925162/smart-krishi-ai/land-prep/land_prep_taro_field?_a=BAMASyhK0",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/papaya-lp-1?_a=BAMASyl40",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/papaya-lp-2?_a=BAMASyl40"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_taro_field",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917202/smart-krishi-ai/crops/taro?_a=BAMASyhK0"
     ]
   },
   {
@@ -5533,7 +5533,7 @@
         "nameBn": "চারা রোপণ",
         "dayStart": 1,
         "dayEnd": 25,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925162/smart-krishi-ai/land-prep/land_prep_taro_field?_a=BAMASyhK0",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_taro_field",
         "guidanceBn": "কচুর লতি (লতিরাজ) চাষের প্রথম ধাপে (1–25 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -5550,19 +5550,19 @@
         "nameBn": "লিফ ব্লাইট ও বিছা পোকা",
         "symptomsBn": "পাতা পচা",
         "ipmBn": "সুষম সার ও আক্রান্ত পাতা অপসারণ",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/potato-d1-1",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/potato-d1-1",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_late_blight"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917203/smart-krishi-ai/crops/taro-stolon?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925162/smart-krishi-ai/land-prep/land_prep_taro_field?_a=BAMASyhK0",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_taro_field",
     "landPreparationImages": [
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925162/smart-krishi-ai/land-prep/land_prep_taro_field?_a=BAMASyhK0",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925163/smart-krishi-ai/land-prep/land_prep_jute_field?_a=BAMASyhK0",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925168/smart-krishi-ai/land-prep/land_prep_cabbage_crop?_a=BAMASyhK0"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_taro_field",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917203/smart-krishi-ai/crops/taro-stolon?_a=BAMASyhK0"
     ]
   },
   {
@@ -5653,7 +5653,7 @@
         "nameBn": "কন্দ রোপণ",
         "dayStart": 1,
         "dayEnd": 30,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925162/smart-krishi-ai/land-prep/land_prep_taro_field?_a=BAMASyhK0",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_taro_field",
         "guidanceBn": "ওল (ওলকচু) চাষের প্রথম ধাপে (1–30 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -5661,7 +5661,7 @@
         "nameBn": "ওল বৃদ্ধি",
         "dayStart": 60,
         "dayEnd": 190,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/carrot-lp-1?_a=BAMASyl40",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_banana_pit",
         "guidanceBn": "মধ্যবর্তী বৃদ্ধি ধাপে (60–190 দিনে) সুষম সার উপরিপ্রয়োগ, পরিমিত সেচ ও পোকামাকড়-রোগবালাই নিয়মিত পর্যবেক্ষণ করুন।"
       },
       {
@@ -5678,19 +5678,19 @@
         "nameBn": "গোড়া পচা (Collar Rot)",
         "symptomsBn": "গোড়া পচে গাছ ভেঙে পড়া",
         "ipmBn": "শোধনকৃত বীজ ও সুনিষ্কাশিত জমি",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Cognac_16_La_Femme_en_rouge_2014.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_root_collar_wilt",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/6/6d/Cognac_16_La_Femme_en_rouge_2014.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/5/59/Lemon_tree_with_phytophtora_02_-_collar_rot.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_root_collar_wilt",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_anthracnose_rot"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917205/smart-krishi-ai/crops/elephant-foot-yam?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925162/smart-krishi-ai/land-prep/land_prep_taro_field?_a=BAMASyhK0",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_taro_field",
     "landPreparationImages": [
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925162/smart-krishi-ai/land-prep/land_prep_taro_field?_a=BAMASyhK0",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/carrot-lp-1?_a=BAMASyl40",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis?_a=BAMASyhK0"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_taro_field",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_banana_pit",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917205/smart-krishi-ai/crops/elephant-foot-yam?_a=BAMASyhK0"
     ]
   },
   {
@@ -5782,7 +5782,7 @@
         "nameBn": "বীজ বপন",
         "dayStart": 1,
         "dayEnd": 7,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Spinach_nursery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "পালং শাক চাষের প্রথম ধাপে (1–7 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -5799,19 +5799,19 @@
         "nameBn": "পাতায় দাগ ও জাব পোকা",
         "symptomsBn": "পাতায় বাদামী দাগ",
         "ipmBn": "আক্রান্ত পাতা অপসারণ ও জৈব দমন",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_aphid_whitefly",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_aphid_whitefly",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_mosaic_yellow_vein"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/spinach?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Spinach_nursery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/c/c2/Spinach_nursery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/papaya-lp-2?_a=BAMASyl40",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925162/smart-krishi-ai/land-prep/land_prep_taro_field?_a=BAMASyhK0"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/spinach?_a=BAMASyhK0"
     ]
   },
   {
@@ -5908,7 +5908,7 @@
         "nameBn": "বপন ও গজানো",
         "dayStart": 1,
         "dayEnd": 6,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Red_rose_-_5595.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "লাল শাক চাষের প্রথম ধাপে (1–6 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -5925,19 +5925,19 @@
         "nameBn": "ড্যাম্পিং অফ / গোড়া পচা",
         "symptomsBn": "চারা নেতিয়ে পড়া",
         "ipmBn": "উঁচু বেড ও অতিরিক্ত সেচ না দেওয়া",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_root_collar_wilt",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_root_collar_wilt",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_anthracnose_rot"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917206/smart-krishi-ai/crops/red-amaranth?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Red_rose_-_5595.jpg",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/c/c5/Red_rose_-_5595.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/1/19/Beckert%27s_descriptive_illustrated_seed_catalogue_-_vegetable%2C_flower_and_field_seeds_%281893%29_%2819736674414%29.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/e/e1/Beckert%27s_descriptive_illustrated_seed_catalogue_-_vegetable%2C_flower_and_field_seeds_%281893%29_%2820359348395%29.jpg"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917206/smart-krishi-ai/crops/red-amaranth?_a=BAMASyhK0"
     ]
   },
   {
@@ -6031,7 +6031,7 @@
         "nameBn": "বপন/কাটিং রোপণ",
         "dayStart": 1,
         "dayEnd": 15,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Basella_Alba_Field_20020400_1.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
         "guidanceBn": "পুঁই শাক চাষের প্রথম ধাপে (1–15 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -6048,19 +6048,19 @@
         "nameBn": "সারকোস্পোরা পাতার দাগ",
         "symptomsBn": "পাতায় গোল বেগুনি দাগ",
         "ipmBn": "আক্রান্ত পাতা ছাঁটাই ও পরিমিত সেচ",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_leaf_spot_mildew",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_leaf_spot_mildew",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_late_blight"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/malabar-spinach?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Basella_Alba_Field_20020400_1.jpg",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/d/dc/Basella_Alba_Field_20020400_1.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/9/91/Basella_Alba_20020400_3.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/a/a5/Basella_Alba_20020400_4.jpg"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/malabar-spinach?_a=BAMASyhK0"
     ]
   },
   {
@@ -6154,7 +6154,7 @@
         "nameBn": "বপন ও গজানো",
         "dayStart": 1,
         "dayEnd": 10,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/0216jfPanoramics_Pulilan_Vegetables_Plants_Philippinesfvf_12.JPG",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "কলমি শাক চাষের প্রথম ধাপে (1–10 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -6171,19 +6171,19 @@
         "nameBn": "সাদা মরিচা",
         "symptomsBn": "পাতার নিচে সাদা দাগ",
         "ipmBn": "সময়মতো শাক কেটে ফেলা",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_leaf_spot_mildew",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_leaf_spot_mildew",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_late_blight"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/water-spinach?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/0216jfPanoramics_Pulilan_Vegetables_Plants_Philippinesfvf_12.JPG",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/6/60/0216jfPanoramics_Pulilan_Vegetables_Plants_Philippinesfvf_12.JPG",
-      "https://upload.wikimedia.org/wikipedia/commons/5/51/0216jfPanoramics_Pulilan_Vegetables_Plants_Philippinesfvf_13.JPG",
-      "https://upload.wikimedia.org/wikipedia/commons/8/8b/0251jfPanoramics_Pulilan_Fields_Plants_Philippinesfvf_16.JPG"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_paddy",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/water-spinach?_a=BAMASyhK0"
     ]
   },
   {
@@ -6278,7 +6278,7 @@
         "nameBn": "ঘন বপন",
         "dayStart": 1,
         "dayEnd": 7,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925163/smart-krishi-ai/land-prep/land_prep_jute_field?_a=BAMASyhK0",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_jute_field",
         "guidanceBn": "পাট শাক চাষের প্রথম ধাপে (1–7 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -6295,19 +6295,19 @@
         "nameBn": "বিছা পোকা",
         "symptomsBn": "পাতা খাওয়া",
         "ipmBn": "দ্রুত সংগ্রহ ও জৈব দমন",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_caterpillar_borer",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_caterpillar_borer",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_brinjal_borer"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917190/smart-krishi-ai/crops/jute-leaf?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925163/smart-krishi-ai/land-prep/land_prep_jute_field?_a=BAMASyhK0",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_jute_field",
     "landPreparationImages": [
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925163/smart-krishi-ai/land-prep/land_prep_jute_field?_a=BAMASyhK0",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth?_a=BAMASyhK0",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/carrot-lp-1?_a=BAMASyl40"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_jute_field",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917190/smart-krishi-ai/crops/jute-leaf?_a=BAMASyhK0"
     ]
   },
   {
@@ -6401,7 +6401,7 @@
         "nameBn": "বপন ও গজানো",
         "dayStart": 1,
         "dayEnd": 12,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis?_a=BAMASyhK0",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
         "guidanceBn": "লাউ শাক চাষের প্রথম ধাপে (1–12 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -6418,19 +6418,19 @@
         "nameBn": "জাব পোকা ও পাউডারি মিলডিউ",
         "symptomsBn": "ডগায় পোকা ও সাদা পাউডার",
         "ipmBn": "সুষম সার ও আক্রান্ত পাতা ছাঁটাই",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_aphid_whitefly",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_aphid_whitefly",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_mosaic_yellow_vein"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/bottle-gourd-leaf?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis?_a=BAMASyhK0",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
     "landPreparationImages": [
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis?_a=BAMASyhK0",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/papaya-lp-1?_a=BAMASyl40",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/papaya-lp-2?_a=BAMASyl40"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/bottle-gourd-leaf?_a=BAMASyhK0"
     ]
   },
   {
@@ -6525,7 +6525,7 @@
         "nameBn": "বপন ও পাতলাকরণ",
         "dayStart": 1,
         "dayEnd": 12,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Gomphrena_or_Globe_Amaranth_%284958047783%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
         "guidanceBn": "ডাঁটা শাক চাষের প্রথম ধাপে (1–12 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -6542,19 +6542,19 @@
         "nameBn": "সাদা মরিচা ও পাতা মোড়ানো পোকা",
         "symptomsBn": "পাতায় সাদা ফোসকা",
         "ipmBn": "সুষম সার ও আক্রান্ত গাছ অপসারণ",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_leaf_spot_mildew",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_leaf_spot_mildew",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_late_blight"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/stem-amaranth?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Gomphrena_or_Globe_Amaranth_%284958047783%29.jpg",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/3/3f/Gomphrena_or_Globe_Amaranth_%284958047783%29.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/a/a2/The_orchid-grower%27s_manual%2C_containing_descriptions_of_the_best_species_and_varieties_of_orchidaceous_plants_in_cultivation_%281894%29_%2820129428434%29.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/2/2d/R._and_J._Farquhar_and_Co%27s._catalogue%2C_1897_-_reliable_tested_seeds_plants%2C_bulbs_fertilizers_tools%2C_etc._%281897%29_%2814776019261%29.jpg"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/stem-amaranth?_a=BAMASyhK0"
     ]
   },
   {
@@ -6646,7 +6646,7 @@
         "nameBn": "বপন",
         "dayStart": 1,
         "dayEnd": 5,
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Naturalis_Biodiversity_Center_-_RMNH.ART.344-Brassica_juncea_var_integrifolia-Brassica_juncea-Sesamum_indicum-Setaria_italica-Panicum_miliaceum-Brassica_rapa-Y%C5%ABshi_Ishizaki-_Cock_Blomhoff_Collection_-pencil_drawing-water_colour.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth",
         "guidanceBn": "সরিষা শাক চাষের প্রথম ধাপে (1–5 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -6663,19 +6663,19 @@
         "nameBn": "জাব পোকা",
         "symptomsBn": "ডগায় পোকা",
         "ipmBn": "ফুল আসার আগে কচি অবস্থায় তুলে ফেলা",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_aphid_whitefly",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_aphid_whitefly",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_mosaic_yellow_vein"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917191/smart-krishi-ai/crops/mustard-greens?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Naturalis_Biodiversity_Center_-_RMNH.ART.344-Brassica_juncea_var_integrifolia-Brassica_juncea-Sesamum_indicum-Setaria_italica-Panicum_miliaceum-Brassica_rapa-Y%C5%ABshi_Ishizaki-_Cock_Blomhoff_Collection_-pencil_drawing-water_colour.jpg",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth",
     "landPreparationImages": [
-      "https://upload.wikimedia.org/wikipedia/commons/a/a9/Naturalis_Biodiversity_Center_-_RMNH.ART.344-Brassica_juncea_var_integrifolia-Brassica_juncea-Sesamum_indicum-Setaria_italica-Panicum_miliaceum-Brassica_rapa-Y%C5%ABshi_Ishizaki-_Cock_Blomhoff_Collection_-pencil_drawing-water_colour.jpg",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/carrot-lp-1?_a=BAMASyl40",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_pit_trellis?_a=BAMASyhK0"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917191/smart-krishi-ai/crops/mustard-greens?_a=BAMASyhK0"
     ]
   },
   {
@@ -6769,7 +6769,7 @@
         "nameBn": "বপন",
         "dayStart": 1,
         "dayEnd": 5,
-        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth?_a=BAMASyhK0",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_carrot_seedlings",
         "guidanceBn": "মুলা শাক চাষের প্রথম ধাপে (1–5 দিনে) সুস্থ চারা রোপণ বা বীজ বপন করে হালকা সেচ দিন এবং আগাছা পরিষ্কার রাখুন।"
       },
       {
@@ -6786,19 +6786,19 @@
         "nameBn": "ফ্লি বিটল / পাতা ছিদ্র পোকা",
         "symptomsBn": "কচি পাতায় ছোট ছিদ্র",
         "ipmBn": "মশারি নেট বা ছাই ছিটানো",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
+        "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_cucurbit_fruit_fly",
         "images": [
-          "https://upload.wikimedia.org/wikipedia/commons/b/bd/Panax_%28Polyscias_guilfoylei%29_Bacterial_leaf_blight%2C_caused_by_Xanthomonas_campestris_pv._hederae_%2815428657671%29.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/25/Panax_Bacterial_leaf_blight_%2816169530148%29.jpg"
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_cucurbit_fruit_fly",
+          "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/diseases/disease_brinjal_borer"
         ]
       }
     ],
     "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/radish-greens?_a=BAMASyhK0",
-    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth?_a=BAMASyhK0",
+    "landPreparationImageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_carrot_seedlings",
     "landPreparationImages": [
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/f_auto,q_auto/v1/smart-krishi-ai/land-prep/land_prep_flat_tilth?_a=BAMASyhK0",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/papaya-lp-2?_a=BAMASyl40",
-      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1797925162/smart-krishi-ai/land-prep/land_prep_taro_field?_a=BAMASyhK0"
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_carrot_seedlings",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_500,q_auto,w_800/v1/smart-krishi-ai/land-prep/land_prep_raised_bed",
+      "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/radish-greens?_a=BAMASyhK0"
     ]
   }
 ]

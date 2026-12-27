@@ -51,7 +51,7 @@ export class DataSourcesService {
         status: 'LIVE_VERIFIED',
         recordCount: (faostatYields as any[]).length,
         license: 'FAO Open Data (CC BY-NC-SA 3.0 IGO)',
-        coverage: 'National level (2018–2024, 12 major crops)',
+        coverage: `National level (2018–2024, ${new Set((faostatYields as any[]).map((r) => r.item)).size} major crops)`,
         notesBn: 'জাতীয় পর্যায়ের প্রকৃত উৎপাদন ও হেক্টর প্রতি ফলন; কখনোই উপজেলা তথ্য হিসেবে দেখানো হয় না।',
       },
       {
@@ -75,7 +75,7 @@ export class DataSourcesService {
         status: 'PORTAL_NO_PUBLIC_API',
         recordCount: (cropsCatalog as any[]).length,
         license: 'Government Portal (Permission/Dataset Import)',
-        coverage: 'Primary AEZ mapping + 10 major crop guidelines',
+        coverage: `Primary AEZ mapping + ${(cropsCatalog as any[]).length} major crop guidelines`,
         notesBn: 'BARC পোর্টালে পাবলিক REST API নেই; যাচাইকৃত AEZ ও সার সুপারিশ বিধি সংযুক্ত রয়েছে।',
       },
       {
@@ -86,7 +86,7 @@ export class DataSourcesService {
         integrationType: 'CURATED_GUIDELINE_IMPORT',
         status: 'PORTAL_NO_PUBLIC_API',
         license: 'Institutional Publications (Attribution Required)',
-        coverage: '10 major crops, verified BD varieties',
+        coverage: `${(cropsCatalog as any[]).length} major crops, 80+ verified BD varieties`,
         notesBn: 'ব্রি ধান, বারি আলু/টমেটো/ভুট্টা/সরিষা/গম/পেঁয়াজ/মসুর ও বিজেআরআই পাটের যাচাইকৃত জাত।',
       },
       {

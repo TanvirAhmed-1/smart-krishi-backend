@@ -39,7 +39,9 @@ export class TasksService {
     const crop = (cropsCatalog as any[]).find((c) => c.slug === params.cropSlug);
     if (!crop) throw new NotFoundException(`Crop '${params.cropSlug}' not found`);
 
-    const startDate = params.plantingDate ? new Date(params.plantingDate) : new Date();
+    const parsedStart = params.plantingDate ? new Date(params.plantingDate) : new Date();
+    const startDate = Number.isNaN(parsedStart.getTime()) ? new Date() : parsedStart;
+    const minDur = Math.max(20, Number(crop.durationDays?.min) || 90);
     const area = Math.max(0.01, Number(params.area) || 1);
     const unit: LandUnitKey = params.unit && params.unit in LAND_UNITS ? params.unit : 'bigha';
     const hectares = toHectares(area, unit);
@@ -66,8 +68,14 @@ export class TasksService {
     const mopTop = Number((totalMop * 0.4).toFixed(1));
 
     const primaryDisease = crop.diseases?.[0];
-    const irrigationDay = Math.max(42, Math.round(crop.durationDays.min * 0.6));
-    const secondSprayDay = Math.max(45, Math.round(crop.durationDays.min * 0.52));
+    const sowDay = minDur <= 35 ? 1 : 2;
+    const fert1Day = minDur >= 60 ? 18 : Math.max(5, Math.round(minDur * 0.3));
+    const spray1Day = minDur >= 60 ? 25 : Math.max(8, Math.round(minDur * 0.42));
+    const fert2Day = minDur >= 60 ? 36 : Math.max(12, Math.round(minDur * 0.56));
+    const irrigationDay =
+      minDur >= 70 ? Math.max(42, Math.round(minDur * 0.6)) : Math.max(14, Math.round(minDur * 0.72));
+    const secondSprayDay =
+      minDur >= 85 ? Math.max(45, Math.round(minDur * 0.52)) : Math.max(15, Math.round(minDur * 0.68));
 
     const summaryInputs = {
       area,
@@ -100,9 +108,9 @@ export class TasksService {
       },
       {
         id: `${crop.slug}-2`,
-        dayOffset: 2,
-        daysAfterLabelBn: 'রোপণের ২ দিন পর',
-        scheduledDate: addDays(startDate, 2),
+        dayOffset: sowDay,
+        daysAfterLabelBn: `রোপণের ${sowDay} দিন পর`,
+        scheduledDate: addDays(startDate, sowDay),
         stageBn: crop.growthStages[0]?.nameBn || 'বীজ/চারা রোপণ',
         taskType: 'SOWING',
         titleBn: `${crop.nameBn} বীজ শোধন ও চারা/বীজ রোপণ`,
@@ -113,9 +121,9 @@ export class TasksService {
       },
       {
         id: `${crop.slug}-3`,
-        dayOffset: 18,
-        daysAfterLabelBn: 'রোপণের ১৮ দিন পর',
-        scheduledDate: addDays(startDate, 18),
+        dayOffset: fert1Day,
+        daysAfterLabelBn: `রোপণের ${fert1Day} দিন পর`,
+        scheduledDate: addDays(startDate, fert1Day),
         stageBn: crop.growthStages[1]?.nameBn || 'প্রাথমিক পরিচর্যা',
         taskType: 'FERTILIZER_1',
         titleBn: '১ম কিস্তি ইউরিয়া সার ও আগাছা পরিষ্কার',
@@ -126,9 +134,9 @@ export class TasksService {
       },
       {
         id: `${crop.slug}-4`,
-        dayOffset: 25,
-        daysAfterLabelBn: 'রোপণের ২৫ দিন পর',
-        scheduledDate: addDays(startDate, 25),
+        dayOffset: spray1Day,
+        daysAfterLabelBn: `রোপণের ${spray1Day} দিন পর`,
+        scheduledDate: addDays(startDate, spray1Day),
         stageBn: crop.growthStages[2]?.nameBn || 'রোগ ও পোকা দমন',
         taskType: 'IPM_SPRAY_1',
         titleBn: `রোগ-পোকা পরীক্ষা ও ১ম বালাইনাশক/IPM ব্যবস্থা${primaryDisease ? ` (${primaryDisease.nameBn})` : ''}`,
@@ -139,9 +147,9 @@ export class TasksService {
       },
       {
         id: `${crop.slug}-5`,
-        dayOffset: 36,
-        daysAfterLabelBn: 'রোপণের ৩৬ দিন পর',
-        scheduledDate: addDays(startDate, 36),
+        dayOffset: fert2Day,
+        daysAfterLabelBn: `রোপণের ${fert2Day} দিন পর`,
+        scheduledDate: addDays(startDate, fert2Day),
         stageBn: crop.growthStages[2]?.nameBn || 'বৃদ্ধি ও সার প্রয়োগ',
         taskType: 'FERTILIZER_2',
         titleBn: '২য় কিস্তি ইউরিয়া ও অবশিষ্ট এমওপি (পটাশ) সার',

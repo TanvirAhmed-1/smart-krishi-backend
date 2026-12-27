@@ -29,28 +29,36 @@ export class FarmsController {
 
   @Post(':id/crops')
   @ApiOperation({ summary: 'Add an active crop to a farm & auto-create lifecycle tasks in MongoDB' })
-  addCrop(@Param('id') id: string, @Body() dto: AddFarmCropDto) {
-    return this.farmsService.addCropToFarm(id, dto);
+  addCrop(
+    @Param('id') id: string,
+    @Body() dto: AddFarmCropDto,
+    @Headers('authorization') auth?: string,
+  ) {
+    return this.farmsService.addCropToFarm(id, dto, verifyOptionalBearer(auth));
   }
 
   @Get('crops/all')
   @ApiOperation({ summary: 'List active crops (optionally filtered by farmId)' })
   @ApiQuery({ name: 'farmId', required: false })
-  listCrops(@Query('farmId') farmId?: string) {
-    return this.farmsService.listFarmCrops(farmId);
+  listCrops(@Query('farmId') farmId?: string, @Headers('authorization') auth?: string) {
+    return this.farmsService.listFarmCrops(farmId, verifyOptionalBearer(auth));
   }
 
   @Post(':id/expenses')
   @ApiOperation({ summary: 'Record a farming expense (Seed, Fertilizer, Irrigation, Labor, etc.) in MongoDB' })
-  addExpense(@Param('id') id: string, @Body() dto: AddFarmExpenseDto) {
-    return this.farmsService.addExpense(id, dto);
+  addExpense(
+    @Param('id') id: string,
+    @Body() dto: AddFarmExpenseDto,
+    @Headers('authorization') auth?: string,
+  ) {
+    return this.farmsService.addExpense(id, dto, verifyOptionalBearer(auth));
   }
 
   @Get('expenses/all')
   @ApiOperation({ summary: 'List all farm expenses (optionally filtered by farmId)' })
   @ApiQuery({ name: 'farmId', required: false })
-  listExpenses(@Query('farmId') farmId?: string) {
-    return this.farmsService.listExpenses(farmId);
+  listExpenses(@Query('farmId') farmId?: string, @Headers('authorization') auth?: string) {
+    return this.farmsService.listExpenses(farmId, verifyOptionalBearer(auth));
   }
 
   @Delete('expenses/:expenseId')
@@ -61,15 +69,19 @@ export class FarmsController {
 
   @Post(':id/harvests')
   @ApiOperation({ summary: 'Record actual harvest & compare Actual vs Estimated revenue/profit' })
-  addHarvest(@Param('id') id: string, @Body() dto: AddFarmHarvestDto) {
-    return this.farmsService.addHarvest(id, dto);
+  addHarvest(
+    @Param('id') id: string,
+    @Body() dto: AddFarmHarvestDto,
+    @Headers('authorization') auth?: string,
+  ) {
+    return this.farmsService.addHarvest(id, dto, verifyOptionalBearer(auth));
   }
 
   @Get('harvests/all')
   @ApiOperation({ summary: 'List recorded farm harvests (Actual vs Estimated comparison)' })
   @ApiQuery({ name: 'farmId', required: false })
-  listHarvests(@Query('farmId') farmId?: string) {
-    return this.farmsService.listHarvests(farmId);
+  listHarvests(@Query('farmId') farmId?: string, @Headers('authorization') auth?: string) {
+    return this.farmsService.listHarvests(farmId, verifyOptionalBearer(auth));
   }
 
   @Post('start-cultivation')

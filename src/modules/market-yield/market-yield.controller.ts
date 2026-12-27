@@ -1,5 +1,6 @@
-import { Body, Controller, Delete, Get, Param, Patch, Post, Query, Req, UseGuards } from '@nestjs/common';
+import { Body, Controller, Delete, Get, Headers, Param, Patch, Post, Query, Req, UseGuards } from '@nestjs/common';
 import { ApiBearerAuth, ApiOperation, ApiQuery, ApiTags } from '@nestjs/swagger';
+import { verifyOptionalBearer } from '../../common/security.utils';
 import { AdminGuard } from '../admin/admin.guard';
 import {
   CostTemplateUpsertInput,
@@ -37,8 +38,12 @@ export class MarketYieldController {
 
   @Post('crops/:slug/report-price')
   @ApiOperation({ summary: 'Submit a farmer selling price report (pending Admin approval)' })
-  submitFarmerReport(@Param('slug') slug: string, @Body() body: FarmerPriceReportInput, @Req() req: any) {
-    return this.service.submitFarmerReport(slug, body, req?.user?.sub);
+  submitFarmerReport(
+    @Param('slug') slug: string,
+    @Body() body: FarmerPriceReportInput,
+    @Headers('authorization') auth?: string,
+  ) {
+    return this.service.submitFarmerReport(slug, body, verifyOptionalBearer(auth)?.sub);
   }
 
   @Post('profit-calculator')

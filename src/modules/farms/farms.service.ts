@@ -157,7 +157,24 @@ export class FarmsService {
     return { persistence: 'IN_MEMORY_FALLBACK', deleted: true };
   }
 
-  async addCropToFarm(farmId: string, dto: AddFarmCropDto) {
+  private async assertFarmIdAccess(farmId: string, actor?: JwtActor | null) {
+    if (this.db.isConnected() && this.db.FarmModel) {
+      const farm = await this.db.FarmModel.findById(farmId).lean();
+      if (farm) this.assertFarmOwnership(farm, actor);
+    } else {
+      const memFarm = this.memoryFarms.find((f) => f._id === farmId);
+      if (memFarm) this.assertFarmOwnership(memFarm, actor);
+    }
+  }
+
+  private async getAccessibleFarmIds(actor?: JwtActor | null): Promise<Set<string> | null> {
+    if (actor && ['Admin', 'Super Admin'].includes(actor.role)) return null;
+    const { data } = await this.listFarms(actor);
+    return new Set((data || []).map((f: any) => String(f._id)));
+  }
+
+  async addCropToFarm(farmId: string, dto: AddFarmCropDto, actor?: JwtActor | null) {
+    await this.assertFarmIdAccess(farmId, actor);
     const crop = (cropsCatalog as any[]).find((c) => c.slug === dto.cropSlug);
     if (!crop) throw new NotFoundException(`Crop '${dto.cropSlug}' not found`);
 
@@ -209,17 +226,28 @@ export class FarmsService {
     return { persistence: 'IN_MEMORY_FALLBACK', data: memDoc, tasksCreated: generated.data.tasks.length };
   }
 
-  async listFarmCrops(farmId?: string) {
+  async listFarmCrops(farmId?: string, actor?: JwtActor | null) {
+    const allowedIds = await this.getAccessibleFarmIds(actor);
+    if (farmId && allowedIds && !allowedIds.has(String(farmId))) {
+      throw new ForbiddenException('এই খামারের ফসল দেখার অনুমতি নেই।');
+    }
     if (this.db.isConnected() && this.db.FarmCropModel) {
-      const filter = farmId ? { farmId } : {};
+      const filter: Record<string, any> = farmId
+        ? { farmId }
+        : allowedIds
+          ? { farmId: { $in: Array.from(allowedIds) } }
+          : {};
       const rows = await this.db.FarmCropModel.find(filter).sort({ createdAt: -1 }).lean();
       return { persistence: 'MONGODB', data: rows };
     }
-    const rows = farmId ? this.memoryCrops.filter((c) => c.farmId === farmId) : this.memoryCrops;
+    const rows = this.memoryCrops.filter((c) =>
+      farmId ? c.farmId === farmId : !allowedIds || allowedIds.has(String(c.farmId)),
+    );
     return { persistence: 'IN_MEMORY_FALLBACK', data: rows };
   }
 
-  async addExpense(farmId: string, dto: AddFarmExpenseDto) {
+  async addExpense(farmId: string, dto: AddFarmExpenseDto, actor?: JwtActor | null) {
+    await this.assertFarmIdAccess(farmId, actor);
     const doc = {
       farmId,
       cropSlug: dto.cropSlug || undefined,
@@ -237,13 +265,23 @@ export class FarmsService {
     return { persistence: 'IN_MEMORY_FALLBACK', data: memDoc };
   }
 
-  async listExpenses(farmId?: string) {
+  async listExpenses(farmId?: string, actor?: JwtActor | null) {
+    const allowedIds = await this.getAccessibleFarmIds(actor);
+    if (farmId && allowedIds && !allowedIds.has(String(farmId))) {
+      throw new ForbiddenException('এই খামারের খরচ দেখার অনুমতি নেই।');
+    }
     if (this.db.isConnected() && this.db.FarmExpenseModel) {
-      const filter = farmId ? { farmId } : {};
+      const filter: Record<string, any> = farmId
+        ? { farmId }
+        : allowedIds
+          ? { farmId: { $in: Array.from(allowedIds) } }
+          : {};
       const rows = await this.db.FarmExpenseModel.find(filter).sort({ createdAt: -1 }).lean();
       return { persistence: 'MONGODB', data: rows };
     }
-    const rows = farmId ? this.memoryExpenses.filter((e) => e.farmId === farmId) : this.memoryExpenses;
+    const rows = this.memoryExpenses.filter((e) =>
+      farmId ? e.farmId === farmId : !allowedIds || allowedIds.has(String(e.farmId)),
+    );
     return { persistence: 'IN_MEMORY_FALLBACK', data: rows };
   }
 
@@ -263,7 +301,8 @@ export class FarmsService {
     return { persistence: 'IN_MEMORY_FALLBACK', deleted: true };
   }
 
-  async addHarvest(farmId: string, dto: AddFarmHarvestDto) {
+  async addHarvest(farmId: string, dto: AddFarmHarvestDto, actor?: JwtActor | null) {
+    await this.assertFarmIdAccess(farmId, actor);
     const crop = (cropsCatalog as any[]).find((c) => c.slug === dto.cropSlug);
     if (!crop) throw new NotFoundException(`Crop '${dto.cropSlug}' not found`);
 
@@ -326,13 +365,23 @@ export class FarmsService {
     return { persistence: 'IN_MEMORY_FALLBACK', data: memDoc };
   }
 
-  async listHarvests(farmId?: string) {
+  async listHarvests(farmId?: string, actor?: JwtActor | null) {
+    const allowedIds = await this.getAccessibleFarmIds(actor);
+    if (farmId && allowedIds && !allowedIds.has(String(farmId))) {
+      throw new ForbiddenException('এই খামারের ফলন দেখার অনুমতি নেই।');
+    }
     if (this.db.isConnected() && this.db.FarmHarvestModel) {
-      const filter = farmId ? { farmId } : {};
+      const filter: Record<string, any> = farmId
+        ? { farmId }
+        : allowedIds
+          ? { farmId: { $in: Array.from(allowedIds) } }
+          : {};
       const rows = await this.db.FarmHarvestModel.find(filter).sort({ createdAt: -1 }).lean();
       return { persistence: 'MONGODB', data: rows };
     }
-    const rows = farmId ? this.memoryHarvests.filter((h) => h.farmId === farmId) : this.memoryHarvests;
+    const rows = this.memoryHarvests.filter((h) =>
+      farmId ? h.farmId === farmId : !allowedIds || allowedIds.has(String(h.farmId)),
+    );
     return { persistence: 'IN_MEMORY_FALLBACK', data: rows };
   }
 

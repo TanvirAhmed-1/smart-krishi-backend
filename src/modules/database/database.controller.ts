@@ -1,5 +1,6 @@
-import { Controller, Get, Post } from '@nestjs/common';
-import { ApiOperation, ApiTags } from '@nestjs/swagger';
+import { Controller, Get, Post, UseGuards } from '@nestjs/common';
+import { ApiBearerAuth, ApiOperation, ApiTags } from '@nestjs/swagger';
+import { AdminGuard } from '../admin/admin.guard';
 import { DatabaseService } from './database.service';
 
 @ApiTags('MongoDB Database Status')
@@ -14,6 +15,8 @@ export class DatabaseController {
   }
 
   @Post('seed')
+  @ApiBearerAuth()
+  @UseGuards(AdminGuard)
   @ApiOperation({ summary: 'Trigger idempotent seeding of verified BD locations, crops, and FAOSTAT yields' })
   seed() {
     return this.db.seedReferenceData();

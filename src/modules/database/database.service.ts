@@ -284,7 +284,7 @@ export class DatabaseService implements OnModuleInit, OnModuleDestroy {
     }
 
     await this.DataImportLogModel!.create({
-      sourceName: 'Verified Catalog Sync (8 Crop Categories, 14 Enriched Crops, BD Geocode, FAOSTAT QCL)',
+      sourceName: `Verified Catalog Sync (${results.cropCategories} Crop Categories, ${results.crops} Enriched Crops, ${results.cropVarieties} Varieties, BD Geocode, FAOSTAT QCL)`,
       recordsImported: Object.values(results).reduce((s, v) => s + v, 0),
       status: 'SUCCESS',
       details: JSON.stringify(results),

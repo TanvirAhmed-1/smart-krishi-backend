@@ -1,11 +1,12 @@
 import { BadRequestException, Injectable, NotFoundException, UnauthorizedException } from '@nestjs/common';
 import * as jwt from 'jsonwebtoken';
+import { getJwtSecret } from '../../common/security.utils';
 import cropsCatalog from '../../data/crops-catalog.json';
 import { DatabaseService } from '../database/database.service';
 
 @Injectable()
 export class ReviewsService {
-  private readonly jwtSecret = process.env.JWT_SECRET || 'smart-krishi-dev-secret-2026';
+  private readonly jwtSecret = getJwtSecret();
 
   constructor(private readonly db: DatabaseService) {}
 
