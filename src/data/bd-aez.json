@@ -1,0 +1,138 @@
+{
+  "source": "BARC Agro-Ecological Zones (AEZ) Classification & SRDI Upazila Nirdeshika Summary",
+  "geographicLevel": "AEZ",
+  "zones": [
+    {
+      "code": "AEZ-1",
+      "nameEn": "Old Himalayan Piedmont Plain",
+      "nameBn": "পুরাতন হিমালয় পাদদেশীয় সমভূমি",
+      "soilTexture": "Sandy Loam to Loam",
+      "soilPhRange": [5.0, 5.8],
+      "salinityRisk": "none",
+      "floodRisk": "low",
+      "organicMatter": "Medium",
+      "districts": ["Panchagarh", "Thakurgaon", "Dinajpur"]
+    },
+    {
+      "code": "AEZ-3",
+      "nameEn": "Tista Meander Floodplain",
+      "nameBn": "তিস্তা প্লাবনভূমি",
+      "soilTexture": "Silt Loam to Sandy Loam",
+      "soilPhRange": [5.5, 6.5],
+      "salinityRisk": "none",
+      "floodRisk": "medium",
+      "organicMatter": "Low-Medium",
+      "districts": ["Rangpur", "Nilphamari", "Lalmonirhat", "Kurigram", "Gaibandha"]
+    },
+    {
+      "code": "AEZ-9",
+      "nameEn": "Old Brahmaputra Floodplain",
+      "nameBn": "পুরাতন ব্রহ্মপুত্র প্লাবনভূমি",
+      "soilTexture": "Silt Loam to Silty Clay Loam",
+      "soilPhRange": [5.4, 6.7],
+      "salinityRisk": "none",
+      "floodRisk": "medium",
+      "organicMatter": "Low-Medium",
+      "districts": ["Mymensingh", "Jamalpur", "Sherpur", "Netrokona", "Kishoreganj", "Tangail", "Narsingdi"]
+    },
+    {
+      "code": "AEZ-11",
+      "nameEn": "High Ganges River Floodplain",
+      "nameBn": "উচ্চ গঙ্গা নদী প্লাবনভূমি",
+      "soilTexture": "Silt Loam to Clay Loam (Calcareous)",
+      "soilPhRange": [6.5, 7.8],
+      "salinityRisk": "none",
+      "floodRisk": "low",
+      "organicMatter": "Low",
+      "districts": ["Rajshahi", "Natore", "Pabna", "Kushtia", "Meherpur", "Chuadanga", "Jhenaidah", "Jashore", "Magura"]
+    },
+    {
+      "code": "AEZ-12",
+      "nameEn": "Low Ganges River Floodplain",
+      "nameBn": "নিম্ন গঙ্গা নদী প্লাবনভূমি",
+      "soilTexture": "Silty Clay Loam to Clay",
+      "soilPhRange": [6.4, 7.6],
+      "salinityRisk": "none",
+      "floodRisk": "high",
+      "organicMatter": "Medium",
+      "districts": ["Faridpur", "Rajbari", "Madaripur", "Gopalganj", "Shariatpur", "Manikganj"]
+    },
+    {
+      "code": "AEZ-13",
+      "nameEn": "Ganges Tidal Floodplain",
+      "nameBn": "গঙ্গা জোয়ার-ভাটা প্লাবনভূমি",
+      "soilTexture": "Silty Clay to Heavy Clay",
+      "soilPhRange": [5.5, 7.4],
+      "salinityRisk": "moderate-high",
+      "floodRisk": "medium",
+      "organicMatter": "Medium",
+      "districts": ["Barishal", "Jhalokati", "Pirojpur", "Patuakhali", "Barguna", "Bhola", "Khulna", "Satkhira", "Bagerhat"]
+    },
+    {
+      "code": "AEZ-18",
+      "nameEn": "Young Meghna Estuarine Floodplain",
+      "nameBn": "নবীন মেঘনা মোহনা প্লাবনভূমি",
+      "soilTexture": "Silt Loam (Slightly Saline in Dry Season)",
+      "soilPhRange": [6.2, 7.5],
+      "salinityRisk": "moderate",
+      "floodRisk": "medium",
+      "organicMatter": "Low-Medium",
+      "districts": ["Noakhali", "Feni", "Lakshmipur", "Chandpur", "Chattogram", "Cox's Bazar"]
+    },
+    {
+      "code": "AEZ-19",
+      "nameEn": "Old Meghna Estuarine Floodplain",
+      "nameBn": "পুরাতন মেঘনা মোহনা প্লাবনভূমি",
+      "soilTexture": "Silt Loam to Silty Clay Loam",
+      "soilPhRange": [5.2, 6.5],
+      "salinityRisk": "none",
+      "floodRisk": "medium-high",
+      "organicMatter": "Medium",
+      "districts": ["Cumilla", "Brahmanbaria", "Narayanganj", "Munshiganj"]
+    },
+    {
+      "code": "AEZ-20",
+      "nameEn": "Eastern Surma-Kusiyara Floodplain",
+      "nameBn": "পূর্ব সুরমা-কুশিয়ারা প্লাবনভূমি",
+      "soilTexture": "Silty Clay Loam to Clay",
+      "soilPhRange": [4.8, 5.8],
+      "salinityRisk": "none",
+      "floodRisk": "high",
+      "organicMatter": "Medium-High",
+      "districts": ["Sylhet", "Sunamganj", "Habiganj", "Moulvibazar"]
+    },
+    {
+      "code": "AEZ-25",
+      "nameEn": "Level Barind Tract",
+      "nameBn": "সমতল বরেন্দ্র ভূমি",
+      "soilTexture": "Silty Loam to Clay Loam",
+      "soilPhRange": [5.2, 6.2],
+      "salinityRisk": "none",
+      "floodRisk": "low",
+      "organicMatter": "Low",
+      "districts": ["Bogura", "Joypurhat", "Naogaon", "Sirajganj", "Chapainawabganj"]
+    },
+    {
+      "code": "AEZ-28",
+      "nameEn": "Madhupur Tract",
+      "nameBn": "মধুপুর গড় অঞ্চল",
+      "soilTexture": "Clay Loam to Red-Brown Terrace Clay",
+      "soilPhRange": [4.8, 5.8],
+      "salinityRisk": "none",
+      "floodRisk": "low",
+      "organicMatter": "Low",
+      "districts": ["Dhaka", "Gazipur"]
+    },
+    {
+      "code": "AEZ-29",
+      "nameEn": "Northern and Eastern Hills",
+      "nameBn": "উত্তর ও পূর্ব পাহাড়ি অঞ্চল",
+      "soilTexture": "Sandy Loam to Clay Loam (Acidic)",
+      "soilPhRange": [4.5, 5.6],
+      "salinityRisk": "none",
+      "floodRisk": "low",
+      "organicMatter": "Medium",
+      "districts": ["Rangamati", "Bandarban", "Khagrachhari"]
+    }
+  ]
+}

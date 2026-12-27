@@ -1,0 +1,1892 @@
+[
+  {
+    "item": "Bananas",
+    "year": 2018,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 49123.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 16.496,
+    "productionTonnes": 810347.0
+  },
+  {
+    "item": "Bananas",
+    "year": 2019,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 48850.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 17.058,
+    "productionTonnes": 833309.0
+  },
+  {
+    "item": "Bananas",
+    "year": 2020,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 49280.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 16.597,
+    "productionTonnes": 817908.0
+  },
+  {
+    "item": "Bananas",
+    "year": 2021,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 49450.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 16.707,
+    "productionTonnes": 826151.0
+  },
+  {
+    "item": "Bananas",
+    "year": 2022,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 49609.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 16.654,
+    "productionTonnes": 826179.0
+  },
+  {
+    "item": "Bananas",
+    "year": 2023,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 49637.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 16.93,
+    "productionTonnes": 840362.0
+  },
+  {
+    "item": "Bananas",
+    "year": 2024,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 49720.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 16.363,
+    "productionTonnes": 813560.0
+  },
+  {
+    "item": "Cabbages",
+    "year": 2018,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 18546.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 17.347,
+    "productionTonnes": 321719.0
+  },
+  {
+    "item": "Cabbages",
+    "year": 2019,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 19182.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 17.257,
+    "productionTonnes": 331020.0
+  },
+  {
+    "item": "Cabbages",
+    "year": 2020,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 22175.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 17.33,
+    "productionTonnes": 384291.0
+  },
+  {
+    "item": "Cabbages",
+    "year": 2021,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 22339.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 17.022,
+    "productionTonnes": 380259.0
+  },
+  {
+    "item": "Cabbages",
+    "year": 2022,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 21501.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 18.373,
+    "productionTonnes": 395035.0
+  },
+  {
+    "item": "Cabbages",
+    "year": 2023,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 21645.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 19.511,
+    "productionTonnes": 422322.0
+  },
+  {
+    "item": "Cabbages",
+    "year": 2024,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 21607.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 20.828,
+    "productionTonnes": 450024.0
+  },
+  {
+    "item": "Carrots and turnips",
+    "year": 2018,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 2057.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 9.078,
+    "productionTonnes": 18674.0
+  },
+  {
+    "item": "Carrots and turnips",
+    "year": 2019,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 3258.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 8.261,
+    "productionTonnes": 26914.0
+  },
+  {
+    "item": "Carrots and turnips",
+    "year": 2020,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 2023.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 10.381,
+    "productionTonnes": 21000.0
+  },
+  {
+    "item": "Carrots and turnips",
+    "year": 2021,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 3679.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 9.997,
+    "productionTonnes": 36780.0
+  },
+  {
+    "item": "Carrots and turnips",
+    "year": 2022,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 3912.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 10.415,
+    "productionTonnes": 40745.0
+  },
+  {
+    "item": "Carrots and turnips",
+    "year": 2023,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 4140.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 11.158,
+    "productionTonnes": 46192.0
+  },
+  {
+    "item": "Carrots and turnips",
+    "year": 2024,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 4053.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 11.277,
+    "productionTonnes": 45706.0
+  },
+  {
+    "item": "Cauliflowers and broccoli",
+    "year": 2018,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 19459.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 14.096,
+    "productionTonnes": 274297.0
+  },
+  {
+    "item": "Cauliflowers and broccoli",
+    "year": 2019,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 20181.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 14.089,
+    "productionTonnes": 284327.0
+  },
+  {
+    "item": "Cauliflowers and broccoli",
+    "year": 2020,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 26001.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 10.89,
+    "productionTonnes": 283157.0
+  },
+  {
+    "item": "Cauliflowers and broccoli",
+    "year": 2021,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 22675.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 12.996,
+    "productionTonnes": 294684.0
+  },
+  {
+    "item": "Cauliflowers and broccoli",
+    "year": 2022,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 22835.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 14.99,
+    "productionTonnes": 342306.0
+  },
+  {
+    "item": "Cauliflowers and broccoli",
+    "year": 2023,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 22853.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 15.042,
+    "productionTonnes": 343758.0
+  },
+  {
+    "item": "Cauliflowers and broccoli",
+    "year": 2024,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 23524.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 18.265,
+    "productionTonnes": 429670.0
+  },
+  {
+    "item": "Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw",
+    "year": 2018,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 101072.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 1.397,
+    "productionTonnes": 141177.0
+  },
+  {
+    "item": "Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw",
+    "year": 2019,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 96800.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 1.544,
+    "productionTonnes": 149473.0
+  },
+  {
+    "item": "Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw",
+    "year": 2020,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 96901.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 1.627,
+    "productionTonnes": 157607.0
+  },
+  {
+    "item": "Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw",
+    "year": 2021,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 100137.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 4.92,
+    "productionTonnes": 492681.0
+  },
+  {
+    "item": "Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw",
+    "year": 2022,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 98324.0,
+    "flag": "I",
+    "yieldTonnesPerHa": 3.815,
+    "productionTonnes": 375092.64
+  },
+  {
+    "item": "Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw",
+    "year": 2023,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 97361.0,
+    "flag": "I",
+    "yieldTonnesPerHa": 2.802,
+    "productionTonnes": 272837.98
+  },
+  {
+    "item": "Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw",
+    "year": 2024,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 99066.0,
+    "flag": "I",
+    "yieldTonnesPerHa": 3.042,
+    "productionTonnes": 301311.46
+  },
+  {
+    "item": "Cucumbers and gherkins",
+    "year": 2018,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 15287.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 7.39,
+    "productionTonnes": 112974.0
+  },
+  {
+    "item": "Cucumbers and gherkins",
+    "year": 2019,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 15374.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 7.749,
+    "productionTonnes": 119136.0
+  },
+  {
+    "item": "Cucumbers and gherkins",
+    "year": 2020,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 15608.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 8.346,
+    "productionTonnes": 130259.0
+  },
+  {
+    "item": "Cucumbers and gherkins",
+    "year": 2021,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 17208.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 9.109,
+    "productionTonnes": 156744.0
+  },
+  {
+    "item": "Cucumbers and gherkins",
+    "year": 2022,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 17278.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 9.494,
+    "productionTonnes": 164036.0
+  },
+  {
+    "item": "Cucumbers and gherkins",
+    "year": 2023,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 17650.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 10.233,
+    "productionTonnes": 180612.0
+  },
+  {
+    "item": "Cucumbers and gherkins",
+    "year": 2024,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 17775.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 10.649,
+    "productionTonnes": 189286.0
+  },
+  {
+    "item": "Eggplants (aubergines)",
+    "year": 2018,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 51144.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 10.089,
+    "productionTonnes": 516007.0
+  },
+  {
+    "item": "Eggplants (aubergines)",
+    "year": 2019,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 52375.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 10.131,
+    "productionTonnes": 530610.0
+  },
+  {
+    "item": "Eggplants (aubergines)",
+    "year": 2020,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 53419.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 10.446,
+    "productionTonnes": 558000.0
+  },
+  {
+    "item": "Eggplants (aubergines)",
+    "year": 2021,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 53419.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 10.989,
+    "productionTonnes": 587000.0
+  },
+  {
+    "item": "Eggplants (aubergines)",
+    "year": 2022,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 54205.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 11.411,
+    "productionTonnes": 618542.0
+  },
+  {
+    "item": "Eggplants (aubergines)",
+    "year": 2023,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 54903.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 12.407,
+    "productionTonnes": 681196.0
+  },
+  {
+    "item": "Eggplants (aubergines)",
+    "year": 2024,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 42045.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 13.407,
+    "productionTonnes": 563689.0
+  },
+  {
+    "item": "Ginger, raw",
+    "year": 2018,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 9609.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 8.267,
+    "productionTonnes": 79438.0
+  },
+  {
+    "item": "Ginger, raw",
+    "year": 2019,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 9610.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 8.349,
+    "productionTonnes": 80234.0
+  },
+  {
+    "item": "Ginger, raw",
+    "year": 2020,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 10304.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 8.238,
+    "productionTonnes": 84887.0
+  },
+  {
+    "item": "Ginger, raw",
+    "year": 2021,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 10276.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 7.952,
+    "productionTonnes": 81715.0
+  },
+  {
+    "item": "Ginger, raw",
+    "year": 2022,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 10429.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 7.877,
+    "productionTonnes": 82152.0
+  },
+  {
+    "item": "Ginger, raw",
+    "year": 2023,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 10399.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 8.051,
+    "productionTonnes": 83726.0
+  },
+  {
+    "item": "Ginger, raw",
+    "year": 2024,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 10388.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 8.007,
+    "productionTonnes": 83175.0
+  },
+  {
+    "item": "Green garlic",
+    "year": 2018,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 71411.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 6.469,
+    "productionTonnes": 461970.0
+  },
+  {
+    "item": "Green garlic",
+    "year": 2019,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 71734.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 6.502,
+    "productionTonnes": 466389.0
+  },
+  {
+    "item": "Green garlic",
+    "year": 2020,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 73564.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 6.599,
+    "productionTonnes": 485447.0
+  },
+  {
+    "item": "Green garlic",
+    "year": 2021,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 72858.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 6.885,
+    "productionTonnes": 501611.0
+  },
+  {
+    "item": "Green garlic",
+    "year": 2022,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 72211.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 7.296,
+    "productionTonnes": 526819.0
+  },
+  {
+    "item": "Green garlic",
+    "year": 2023,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 71706.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 7.655,
+    "productionTonnes": 548907.0
+  },
+  {
+    "item": "Green garlic",
+    "year": 2024,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 70625.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 7.471,
+    "productionTonnes": 527665.0
+  },
+  {
+    "item": "Jute, raw or retted",
+    "year": 2018,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 758218.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 2.128,
+    "productionTonnes": 1613762.0
+  },
+  {
+    "item": "Jute, raw or retted",
+    "year": 2019,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 749658.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 2.135,
+    "productionTonnes": 1600474.0
+  },
+  {
+    "item": "Jute, raw or retted",
+    "year": 2020,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 679493.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 2.578,
+    "productionTonnes": 1751635.0
+  },
+  {
+    "item": "Jute, raw or retted",
+    "year": 2021,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 682170.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 2.466,
+    "productionTonnes": 1681938.57
+  },
+  {
+    "item": "Jute, raw or retted",
+    "year": 2022,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 727382.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 2.524,
+    "productionTonnes": 1835937.0
+  },
+  {
+    "item": "Jute, raw or retted",
+    "year": 2023,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 729891.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 2.578,
+    "productionTonnes": 1881441.0
+  },
+  {
+    "item": "Jute, raw or retted",
+    "year": 2024,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 723639.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 2.883,
+    "productionTonnes": 2086101.0
+  },
+  {
+    "item": "Lentils, dry",
+    "year": 2018,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 155963.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 1.133,
+    "productionTonnes": 176633.0
+  },
+  {
+    "item": "Lentils, dry",
+    "year": 2019,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 142418.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 1.232,
+    "productionTonnes": 175384.0
+  },
+  {
+    "item": "Lentils, dry",
+    "year": 2020,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 141282.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 1.255,
+    "productionTonnes": 177354.0
+  },
+  {
+    "item": "Lentils, dry",
+    "year": 2021,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 145972.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 1.271,
+    "productionTonnes": 185500.0
+  },
+  {
+    "item": "Lentils, dry",
+    "year": 2022,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 144454.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 1.32,
+    "productionTonnes": 190743.0
+  },
+  {
+    "item": "Lentils, dry",
+    "year": 2023,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 135396.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 1.454,
+    "productionTonnes": 196829.0
+  },
+  {
+    "item": "Lentils, dry",
+    "year": 2024,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 124892.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 1.48,
+    "productionTonnes": 184819.0
+  },
+  {
+    "item": "Maize (corn)",
+    "year": 2018,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 400478.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 8.21,
+    "productionTonnes": 3288102.0
+  },
+  {
+    "item": "Maize (corn)",
+    "year": 2019,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 445099.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 8.019,
+    "productionTonnes": 3569321.0
+  },
+  {
+    "item": "Maize (corn)",
+    "year": 2020,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 471709.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 8.512,
+    "productionTonnes": 4015306.0
+  },
+  {
+    "item": "Maize (corn)",
+    "year": 2021,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 479826.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 8.579,
+    "productionTonnes": 4116438.0
+  },
+  {
+    "item": "Maize (corn)",
+    "year": 2022,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 478227.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 8.912,
+    "productionTonnes": 4261845.0
+  },
+  {
+    "item": "Maize (corn)",
+    "year": 2023,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 496882.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 9.243,
+    "productionTonnes": 4592507.0
+  },
+  {
+    "item": "Maize (corn)",
+    "year": 2024,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 496681.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 9.246,
+    "productionTonnes": 4592508.0
+  },
+  {
+    "item": "Mangoes, guavas and mangosteens",
+    "year": 2018,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 48947.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 28.752,
+    "productionTonnes": 1407308.0
+  },
+  {
+    "item": "Mangoes, guavas and mangosteens",
+    "year": 2019,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 134354.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 10.839,
+    "productionTonnes": 1456331.0
+  },
+  {
+    "item": "Mangoes, guavas and mangosteens",
+    "year": 2020,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 122498.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 11.824,
+    "productionTonnes": 1448396.0
+  },
+  {
+    "item": "Mangoes, guavas and mangosteens",
+    "year": 2021,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 139798.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 10.433,
+    "productionTonnes": 1458554.0
+  },
+  {
+    "item": "Mangoes, guavas and mangosteens",
+    "year": 2022,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 139132.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 10.438,
+    "productionTonnes": 1452303.0
+  },
+  {
+    "item": "Mangoes, guavas and mangosteens",
+    "year": 2023,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 142373.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 10.596,
+    "productionTonnes": 1508547.0
+  },
+  {
+    "item": "Mangoes, guavas and mangosteens",
+    "year": 2024,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 176865.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 11.877,
+    "productionTonnes": 2100639.0
+  },
+  {
+    "item": "Okra",
+    "year": 2018,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 11454.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 4.902,
+    "productionTonnes": 56145.0
+  },
+  {
+    "item": "Okra",
+    "year": 2019,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 11593.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 4.674,
+    "productionTonnes": 54183.0
+  },
+  {
+    "item": "Okra",
+    "year": 2020,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 11736.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 4.772,
+    "productionTonnes": 56000.0
+  },
+  {
+    "item": "Okra",
+    "year": 2021,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 12140.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 5.766,
+    "productionTonnes": 70000.0
+  },
+  {
+    "item": "Okra",
+    "year": 2022,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 12270.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 6.947,
+    "productionTonnes": 85233.0
+  },
+  {
+    "item": "Okra",
+    "year": 2023,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 12559.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 7.645,
+    "productionTonnes": 96018.0
+  },
+  {
+    "item": "Okra",
+    "year": 2024,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 12654.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 7.83,
+    "productionTonnes": 99079.0
+  },
+  {
+    "item": "Onions and shallots, dry (excluding dehydrated)",
+    "year": 2018,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 178506.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 9.735,
+    "productionTonnes": 1737714.0
+  },
+  {
+    "item": "Onions and shallots, dry (excluding dehydrated)",
+    "year": 2019,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 172456.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 10.454,
+    "productionTonnes": 1802868.0
+  },
+  {
+    "item": "Onions and shallots, dry (excluding dehydrated)",
+    "year": 2020,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 185273.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 10.546,
+    "productionTonnes": 1953800.0
+  },
+  {
+    "item": "Onions and shallots, dry (excluding dehydrated)",
+    "year": 2021,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 194296.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 11.677,
+    "productionTonnes": 2268754.0
+  },
+  {
+    "item": "Onions and shallots, dry (excluding dehydrated)",
+    "year": 2022,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 205405.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 12.254,
+    "productionTonnes": 2517070.0
+  },
+  {
+    "item": "Onions and shallots, dry (excluding dehydrated)",
+    "year": 2023,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 203606.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 12.509,
+    "productionTonnes": 2546994.0
+  },
+  {
+    "item": "Onions and shallots, dry (excluding dehydrated)",
+    "year": 2024,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 207822.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 14.038,
+    "productionTonnes": 2917354.0
+  },
+  {
+    "item": "Papayas",
+    "year": 2018,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 33390.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 3.941,
+    "productionTonnes": 131598.0
+  },
+  {
+    "item": "Papayas",
+    "year": 2019,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 18732.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 7.25,
+    "productionTonnes": 135809.0
+  },
+  {
+    "item": "Papayas",
+    "year": 2020,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 36440.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 3.586,
+    "productionTonnes": 130679.0
+  },
+  {
+    "item": "Papayas",
+    "year": 2021,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 10685.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 11.77,
+    "productionTonnes": 125758.0
+  },
+  {
+    "item": "Papayas",
+    "year": 2022,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 8876.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 16.601,
+    "productionTonnes": 147350.0
+  },
+  {
+    "item": "Papayas",
+    "year": 2023,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 7280.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 19.961,
+    "productionTonnes": 145316.0
+  },
+  {
+    "item": "Papayas",
+    "year": 2024,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 7155.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 20.427,
+    "productionTonnes": 146157.0
+  },
+  {
+    "item": "Peas, dry",
+    "year": 2018,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 7181.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 1.133,
+    "productionTonnes": 8139.0
+  },
+  {
+    "item": "Peas, dry",
+    "year": 2019,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 7097.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 1.048,
+    "productionTonnes": 7439.0
+  },
+  {
+    "item": "Peas, dry",
+    "year": 2020,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 8333.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 1.053,
+    "productionTonnes": 8777.0
+  },
+  {
+    "item": "Peas, dry",
+    "year": 2021,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 7487.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 1.075,
+    "productionTonnes": 8051.0
+  },
+  {
+    "item": "Peas, dry",
+    "year": 2022,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 7396.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 1.099,
+    "productionTonnes": 8131.0
+  },
+  {
+    "item": "Peas, dry",
+    "year": 2023,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 6978.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 1.105,
+    "productionTonnes": 7707.0
+  },
+  {
+    "item": "Peas, dry",
+    "year": 2024,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 6891.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 1.16,
+    "productionTonnes": 7994.0
+  },
+  {
+    "item": "Plantains and cooking bananas",
+    "year": 2018,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 11351.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 13.835,
+    "productionTonnes": 157037.0
+  },
+  {
+    "item": "Plantains and cooking bananas",
+    "year": 2019,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 11273.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 14.272,
+    "productionTonnes": 160891.0
+  },
+  {
+    "item": "Plantains and cooking bananas",
+    "year": 2020,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 11823.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 14.116,
+    "productionTonnes": 166890.0
+  },
+  {
+    "item": "Plantains and cooking bananas",
+    "year": 2021,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 11700.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 15.299,
+    "productionTonnes": 179000.0
+  },
+  {
+    "item": "Plantains and cooking bananas",
+    "year": 2022,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 11600.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 15.814,
+    "productionTonnes": 183438.0
+  },
+  {
+    "item": "Plantains and cooking bananas",
+    "year": 2023,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 11840.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 15.68,
+    "productionTonnes": 185654.0
+  },
+  {
+    "item": "Plantains and cooking bananas",
+    "year": 2024,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 11719.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 15.745,
+    "productionTonnes": 184515.0
+  },
+  {
+    "item": "Potatoes",
+    "year": 2018,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 477419.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 20.411,
+    "productionTonnes": 9744412.0
+  },
+  {
+    "item": "Potatoes",
+    "year": 2019,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 468395.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 20.613,
+    "productionTonnes": 9655082.0
+  },
+  {
+    "item": "Potatoes",
+    "year": 2020,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 461351.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 20.822,
+    "productionTonnes": 9606000.0
+  },
+  {
+    "item": "Potatoes",
+    "year": 2021,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 468699.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 21.095,
+    "productionTonnes": 9887242.0
+  },
+  {
+    "item": "Potatoes",
+    "year": 2022,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 464011.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 21.863,
+    "productionTonnes": 10144835.0
+  },
+  {
+    "item": "Potatoes",
+    "year": 2023,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 455523.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 22.901,
+    "productionTonnes": 10431736.0
+  },
+  {
+    "item": "Potatoes",
+    "year": 2024,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 456979.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 23.198,
+    "productionTonnes": 10601182.0
+  },
+  {
+    "item": "Pumpkins, squash and gourds",
+    "year": 2018,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 56582.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 10.607,
+    "productionTonnes": 600141.0
+  },
+  {
+    "item": "Pumpkins, squash and gourds",
+    "year": 2019,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 58378.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 10.877,
+    "productionTonnes": 634951.0
+  },
+  {
+    "item": "Pumpkins, squash and gourds",
+    "year": 2020,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 61233.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 10.962,
+    "productionTonnes": 671256.0
+  },
+  {
+    "item": "Pumpkins, squash and gourds",
+    "year": 2021,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 60622.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 11.481,
+    "productionTonnes": 696000.0
+  },
+  {
+    "item": "Pumpkins, squash and gourds",
+    "year": 2022,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 61500.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 12.228,
+    "productionTonnes": 752000.0
+  },
+  {
+    "item": "Pumpkins, squash and gourds",
+    "year": 2023,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 61100.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 12.586,
+    "productionTonnes": 769000.0
+  },
+  {
+    "item": "Pumpkins, squash and gourds",
+    "year": 2024,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 61100.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 13.607,
+    "productionTonnes": 831384.0
+  },
+  {
+    "item": "Rape or colza seed",
+    "year": 2018,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 307504.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 1.143,
+    "productionTonnes": 351537.0
+  },
+  {
+    "item": "Rape or colza seed",
+    "year": 2019,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 270018.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 1.155,
+    "productionTonnes": 311740.0
+  },
+  {
+    "item": "Rape or colza seed",
+    "year": 2020,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 309115.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 1.159,
+    "productionTonnes": 358249.0
+  },
+  {
+    "item": "Rape or colza seed",
+    "year": 2021,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 329538.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 1.204,
+    "productionTonnes": 396594.0
+  },
+  {
+    "item": "Rape or colza seed",
+    "year": 2022,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 330730.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 1.239,
+    "productionTonnes": 409659.0
+  },
+  {
+    "item": "Rape or colza seed",
+    "year": 2023,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 383251.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 1.428,
+    "productionTonnes": 547425.0
+  },
+  {
+    "item": "Rape or colza seed",
+    "year": 2024,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 462996.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 1.377,
+    "productionTonnes": 637745.0
+  },
+  {
+    "item": "Rice",
+    "year": 2018,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 11586644.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 4.714,
+    "productionTonnes": 54614714.97
+  },
+  {
+    "item": "Rice",
+    "year": 2019,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 11443428.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 4.787,
+    "productionTonnes": 54784186.92
+  },
+  {
+    "item": "Rice",
+    "year": 2020,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 11693246.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 4.794,
+    "productionTonnes": 56056815.18
+  },
+  {
+    "item": "Rice",
+    "year": 2021,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 11666205.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 4.866,
+    "productionTonnes": 56772472.25
+  },
+  {
+    "item": "Rice",
+    "year": 2022,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 11600658.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 4.98,
+    "productionTonnes": 57776021.6
+  },
+  {
+    "item": "Rice",
+    "year": 2023,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 11637915.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 5.207,
+    "productionTonnes": 60601180.62
+  },
+  {
+    "item": "Rice",
+    "year": 2024,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 11448789.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 5.291,
+    "productionTonnes": 60570453.05
+  },
+  {
+    "item": "Sesame seed",
+    "year": 2018,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 37567.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 0.928,
+    "productionTonnes": 34859.0
+  },
+  {
+    "item": "Sesame seed",
+    "year": 2019,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 34206.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 0.924,
+    "productionTonnes": 31613.0
+  },
+  {
+    "item": "Sesame seed",
+    "year": 2020,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 33657.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 0.944,
+    "productionTonnes": 31786.0
+  },
+  {
+    "item": "Sesame seed",
+    "year": 2021,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 34701.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 0.935,
+    "productionTonnes": 32434.0
+  },
+  {
+    "item": "Sesame seed",
+    "year": 2022,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 33047.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 0.94,
+    "productionTonnes": 31060.0
+  },
+  {
+    "item": "Sesame seed",
+    "year": 2023,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 31771.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 0.967,
+    "productionTonnes": 30714.0
+  },
+  {
+    "item": "Sesame seed",
+    "year": 2024,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 30735.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 0.976,
+    "productionTonnes": 29997.0
+  },
+  {
+    "item": "Spinach",
+    "year": 2018,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 9257.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 6.007,
+    "productionTonnes": 55609.0
+  },
+  {
+    "item": "Spinach",
+    "year": 2019,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 9580.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 6.014,
+    "productionTonnes": 57616.0
+  },
+  {
+    "item": "Spinach",
+    "year": 2020,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 5797.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 10.247,
+    "productionTonnes": 59400.0
+  },
+  {
+    "item": "Spinach",
+    "year": 2021,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 9976.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 6.066,
+    "productionTonnes": 60516.0
+  },
+  {
+    "item": "Spinach",
+    "year": 2022,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 9919.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 6.236,
+    "productionTonnes": 61859.0
+  },
+  {
+    "item": "Spinach",
+    "year": 2023,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 9938.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 6.376,
+    "productionTonnes": 63367.0
+  },
+  {
+    "item": "Spinach",
+    "year": 2024,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 9860.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 6.779,
+    "productionTonnes": 66839.0
+  },
+  {
+    "item": "Sweet potatoes",
+    "year": 2018,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 23975.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 10.295,
+    "productionTonnes": 246816.0
+  },
+  {
+    "item": "Sweet potatoes",
+    "year": 2019,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 23014.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 10.249,
+    "productionTonnes": 235881.0
+  },
+  {
+    "item": "Sweet potatoes",
+    "year": 2020,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 24543.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 10.012,
+    "productionTonnes": 245719.0
+  },
+  {
+    "item": "Sweet potatoes",
+    "year": 2021,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 26517.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 10.552,
+    "productionTonnes": 279801.0
+  },
+  {
+    "item": "Sweet potatoes",
+    "year": 2022,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 28940.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 10.495,
+    "productionTonnes": 303710.0
+  },
+  {
+    "item": "Sweet potatoes",
+    "year": 2023,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 28951.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 10.491,
+    "productionTonnes": 303717.0
+  },
+  {
+    "item": "Sweet potatoes",
+    "year": 2024,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 27953.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 10.806,
+    "productionTonnes": 302073.0
+  },
+  {
+    "item": "Tomatoes",
+    "year": 2018,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 28130.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 13.688,
+    "productionTonnes": 385038.0
+  },
+  {
+    "item": "Tomatoes",
+    "year": 2019,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 28205.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 13.744,
+    "productionTonnes": 387653.0
+  },
+  {
+    "item": "Tomatoes",
+    "year": 2020,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 28514.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 14.572,
+    "productionTonnes": 415494.0
+  },
+  {
+    "item": "Tomatoes",
+    "year": 2021,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 29493.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 15.184,
+    "productionTonnes": 447815.0
+  },
+  {
+    "item": "Tomatoes",
+    "year": 2022,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 29603.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 14.941,
+    "productionTonnes": 442299.0
+  },
+  {
+    "item": "Tomatoes",
+    "year": 2023,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 31151.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 15.062,
+    "productionTonnes": 469204.0
+  },
+  {
+    "item": "Tomatoes",
+    "year": 2024,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 31111.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 15.798,
+    "productionTonnes": 491488.0
+  },
+  {
+    "item": "Wheat",
+    "year": 2018,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 351213.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 3.13,
+    "productionTonnes": 1099373.0
+  },
+  {
+    "item": "Wheat",
+    "year": 2019,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 330348.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 3.078,
+    "productionTonnes": 1016811.0
+  },
+  {
+    "item": "Wheat",
+    "year": 2020,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 332254.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 3.097,
+    "productionTonnes": 1029000.0
+  },
+  {
+    "item": "Wheat",
+    "year": 2021,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 328938.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 3.3,
+    "productionTonnes": 1085368.0
+  },
+  {
+    "item": "Wheat",
+    "year": 2022,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 314738.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 3.45,
+    "productionTonnes": 1085834.0
+  },
+  {
+    "item": "Wheat",
+    "year": 2023,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 316832.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 3.495,
+    "productionTonnes": 1107195.0
+  },
+  {
+    "item": "Wheat",
+    "year": 2024,
+    "source": "FAOSTAT QCL (Area Code 16: Bangladesh)",
+    "geographicLevel": "NATIONAL",
+    "areaHarvestedHa": 311677.0,
+    "flag": "A",
+    "yieldTonnesPerHa": 3.761,
+    "productionTonnes": 1172242.0
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "cereal",
+    "nameEn": "Cereal",
+    "nameBn": "দানা শস্য",
+    "descriptionBn": "ধান, গম ও ভুট্টা — বাংলাদেশের প্রধান খাদ্যশস্য ও কার্বোহাইড্রেট উৎস",
+    "icon": "Wheat",
+    "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/boro-rice?_a=BAMASyhK0"
+  },
+  {
+    "slug": "tuber",
+    "nameEn": "Tuber",
+    "nameBn": "কন্দাল ফসল",
+    "descriptionBn": "আলু, মিষ্টি আলু, কচু ও ওল — শর্করা ও খনিজ সমৃদ্ধ কন্দ জাতীয় ফসল",
+    "icon": "Sprout",
+    "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/potato?_a=BAMASyhK0"
+  },
+  {
+    "slug": "oilseed",
+    "nameEn": "Oilseed",
+    "nameBn": "তৈলবীজ",
+    "descriptionBn": "সরিষা ও তিল — বাংলাদেশের প্রধান ভোজ্যতেল ফসল",
+    "icon": "Droplets",
+    "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1797917172/smart-krishi-ai/crops/mustard?_a=BAMASyhK0"
+  },
+  {
+    "slug": "pulse",
+    "nameEn": "Pulse",
+    "nameBn": "ডাল ফসল",
+    "descriptionBn": "মসুর ডাল ও মটরশুঁটি — প্রোটিন সমৃদ্ধ ও মাটির নাইট্রোজেন বৃদ্ধিকারী ফসল",
+    "icon": "Bean",
+    "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/lentil?_a=BAMASyhK0"
+  },
+  {
+    "slug": "vegetable",
+    "nameEn": "Vegetable",
+    "nameBn": "সবজি",
+    "descriptionBn": "বেগুন, টমেটো, ফুলকপি, বাঁধাকপি, কুমড়া, করলা, শসা, ঢেঁড়স, পেঁপে, সজনে ইত্যাদি",
+    "icon": "Salad",
+    "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/tomato?_a=BAMASyhK0"
+  },
+  {
+    "slug": "leafy-greens",
+    "nameEn": "Leafy Greens",
+    "nameBn": "শাক",
+    "descriptionBn": "পালং, লাল, পুঁই, কলমি, পাট, লাউ, ডাঁটা, সরিষা ও মুলা শাক — ভিটামিন ও আয়রনের দ্রুত বর্ধনশীল উৎস",
+    "icon": "Leaf",
+    "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/spinach?_a=BAMASyhK0"
+  },
+  {
+    "slug": "spice",
+    "nameEn": "Spice",
+    "nameBn": "মসলা ফসল",
+    "descriptionBn": "পেঁয়াজ, রসুন, আদা, হলুদ ও মরিচ — উচ্চ বাজারমূল্যের অর্থকরী মসলা",
+    "icon": "Flame",
+    "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/chilli?_a=BAMASyhK0"
+  },
+  {
+    "slug": "fiber",
+    "nameEn": "Fiber",
+    "nameBn": "আঁশ ফসল",
+    "descriptionBn": "তোষা পাট — বাংলাদেশের ঐতিহ্যবাহী সোনালী আঁশ ও খরিফ-১ ফসল",
+    "icon": "Layers",
+    "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/jute?_a=BAMASyhK0"
+  },
+  {
+    "slug": "fruit",
+    "nameEn": "Fruit",
+    "nameBn": "ফলমূল",
+    "descriptionBn": "আম, কলা ও পেঁপে — পুষ্টিকর ও বাণিজ্যিক বাগান ফসল",
+    "icon": "Apple",
+    "imageUrl": "https://res.cloudinary.com/tkxnkgcq/image/upload/c_fill,f_auto,g_auto,h_450,q_auto,w_650/v1/smart-krishi-ai/crops/mango?_a=BAMASyhK0"
+  }
+]
