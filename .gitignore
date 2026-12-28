@@ -4,7 +4,7 @@ coverage/
 public/uploads/
 .env
 .env.*
-!.env.example
+.env.example
 *.log
 *.tsbuildinfo
 .DS_Store
