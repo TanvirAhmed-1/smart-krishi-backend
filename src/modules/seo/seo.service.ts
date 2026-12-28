@@ -210,7 +210,7 @@ export class SeoService {
 
     try {
       const ai = new GoogleGenAI({ apiKey });
-      const model = (process.env.GEMINI_MODEL || 'gemini-2.5-flash').trim();
+      const model = (process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite').trim();
       const prompt = [
         'You are a senior Bengali Technical SEO specialist for Bangladesh agriculture platform "স্মার্ট কৃষি AI (Smart Krishi AI)".',
         `Generate high-CTR, accurate SEO metadata in natural Bangla (with English term in parentheses where helpful) for:`,
